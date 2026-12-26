@@ -41,6 +41,6 @@ const EN = {
   'Deine Farbe': 'Your colour', 'Launcher, Menü und Effekte ziehen zusammen um. Probier es oben auf dieser Seite aus.': 'Launcher, menu and effects change together. Try it at the top of this page.', 'Drei kleine Spiele': 'Three small games', '2048, Snake und Meteore für die Warteschlange.': '2048, Snake and Meteors for the queue.',
   'Alles verschiebbar': 'Move everything', 'Zieh jede Anzeige dorthin, wo du sie magst.': 'Drag every display to where you like it.',
   'Garderobe': 'Wardrobe', 'Zieh dich an': 'Get dressed', 'Art der Kleidung': 'Kind of clothing',
-  'Hüte, Masken, Jetpacks, Schuhe und ganze Kostüme im Pixel-Stil. Dazu läuft ein Tier neben dir her. Es sitzt, schläft und freut sich, wenn du dich daneben duckst.': 'Hats, masks, jetpacks, shoes and full costumes in pixel style. A pet walks beside you, too. It sits, sleeps and is happy when you crouch next to it.',
+  'Hüte, Masken, Jetpacks, Schuhe und ganze Kostüme im Pixel-Stil. Dazu läuft ein Tier neben dir her. Es macht 26 Emotes, vom Salto bis zum Breakdance, und trägt selbst Hut, Brille und Jetpack.': 'Hats, masks, jetpacks, shoes and full costumes in pixel style. A pet walks beside you, too. It has 26 emotes, from backflip to breakdance, and wears hats, glasses and jetpacks itself.',
   'Tiere': 'Pets', 'Hüte': 'Hats', 'Gesicht': 'Face', 'Ketten': 'Necklaces', 'Oberteile': 'Tops', 'Schulter': 'Shoulder', 'Rücken': 'Back', 'Beine': 'Legs', 'Schuhe': 'Shoes', 'Kostüme': 'Costumes',
 }

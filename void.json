@@ -1,19 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "14.6.1",
+  "version": "14.8.0",
   "file": "Void-Setup.exe",
-  "sha256": "8cbd9e2f4e6a32e29bfb039963cb7dfa46cb33762213671224b728047d2f3512",
-  "size": 103021090,
+  "sha256": "82eff563d5a4059fe85dd50f21fb72a892066d7e7414ab4a63bb21affc55d561",
+  "size": 107001898,
   "news": [
-    "Neu: Void holt sich Updates jetzt selbst aus dem Internet. Ein Klick auf den Update-Knopf genügt, auch bei deinen Freunden",
-    "Neu: Garderobe im Pixel-Stil mit 10.000 Kleidungsstücken und 1.200 kleinen Tieren (110 Arten)"
+    "Das Menü ist jetzt ein Weltall: Jede Seite ist ein Planet, ein leuchtender Strom fließt ins schwarze Loch",
+    "Klick aufs schwarze Loch: Sternenkarte in 3D zum Drehen, Zoomen und Hinfliegen",
+    "Neue Seite Schematics: Baupläne laden, ansehen, hinstellen, drehen und spiegeln",
+    "Autoplace (Taste O) baut den Plan, der richtige Block kommt von allein in die Hand",
+    "Materialliste, Schichten, falsche Blöcke rot, sofort bauen und rückgängig im Kreativmodus",
+    "Dein Tier kann einen Namen haben, er schwebt über ihm",
+    "Tier-Emotes (Taste U) und Kleidung für Tiere"
   ],
-  "sign": "DAxKA4t07ISCOkRrdwbXCkOT7lv/t4uPuNl4lrrNVZGygj43cO/Yy22VMek/asxAGKW5X9N2Fmvu+Yfv5YlmAg==",
+  "sign": "5bFpkWi6ER04VRFi2XVrVstxLMQ0fui8F6ph4+5UhOVQMJBhwAxHBjRxNbBfh1my/xvmE9qbgQWBb94vSxU8CQ==",
   "parts": [
-    "Void-14.6.1-teil1.bin",
-    "Void-14.6.1-teil2.bin",
-    "Void-14.6.1-teil3.bin",
-    "Void-14.6.1-teil4.bin",
-    "Void-14.6.1-teil5.bin"
+    "Void-14.8.0-teil1.bin",
+    "Void-14.8.0-teil2.bin",
+    "Void-14.8.0-teil3.bin",
+    "Void-14.8.0-teil4.bin",
+    "Void-14.8.0-teil5.bin"
   ]
 }
