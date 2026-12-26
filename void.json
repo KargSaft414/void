@@ -1,23 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "16.0.0",
+  "version": "16.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "85750997bba89d2bb81c2e84a8db5c26917f20590524dc2e6e9b0ac7c49bf965",
-  "size": 111597338,
+  "sha256": "d8d66bf737b7fbf651b2862ce65b2d3eafaeccac1d1250901d99d0004c619722",
+  "size": 111615628,
   "news": [
-    "Neue Seite Garderobe mit 1000 lebendigen Umhängen, alle bewegen sich",
-    "Mit der Elytra breitet sich dein Umhang-Design auf beiden Flügeln aus",
-    "1000 Schilde in 20 Formen: rund, Stern, Herz, Zahnrad, Wappen und mehr",
-    "Freunde mit Void sehen deinen Umhang und deinen Schild",
-    "Lieblinge, Suche, Gruppen und Zufall helfen beim Aussuchen",
-    "Anti-Leak: Alle Steinsorten unter der Erde sehen jetzt aus wie normaler Stein"
+    "Schilde neu gemacht: größer, nicht mehr durchsichtig, mit Edelsteinen, Stacheln und Metallrand",
+    "24 Arten Flügel für Schilde. Beim Blocken gehen sie auf",
+    "Schilde schweben nicht mehr herum, du hältst sie richtig in der Hand",
+    "Größe und Flügel stellst du in der Garderobe ein",
+    "Live-Schutz ist nur an, solange du streamst oder in Discord deinen Bildschirm teilst",
+    "Der Wechsel geht sofort, ohne Ladebildschirm, und Bruchtiefenschiefer wird auch zu Stein"
   ],
-  "sign": "zjdA6+x70Efp0Le+jjFbjjM4B/MyzNIP73pqM5r08UZSU5IAKSlgFCRQvUbf7eF08nAigceB9WZO3rmUx1q2AA==",
+  "sign": "E33pq689g2DtFtEJ7s9PeNHqs60mTBb5S77c/4Qd691HvE+zqKSTD8gSgBUVSSb2d+jmP7JVBCHhUHgtX4RzDg==",
   "parts": [
-    "Void-16.0.0-teil1.bin",
-    "Void-16.0.0-teil2.bin",
-    "Void-16.0.0-teil3.bin",
-    "Void-16.0.0-teil4.bin",
-    "Void-16.0.0-teil5.bin"
+    "Void-16.1.0-teil1.bin",
+    "Void-16.1.0-teil2.bin",
+    "Void-16.1.0-teil3.bin",
+    "Void-16.1.0-teil4.bin",
+    "Void-16.1.0-teil5.bin"
   ]
 }
