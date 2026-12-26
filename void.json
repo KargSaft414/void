@@ -1,23 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "17.0.0",
+  "version": "17.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "093d14c3c0d1ef3a22218a6f634f7b65a5e009cbfd258c3a3894e4a68e2323eb",
-  "size": 112780524,
+  "sha256": "45ea664daa11e6687edb45ba9369903b42de5dcde175e2cf947ff1e3417ad12c",
+  "size": 113286823,
   "news": [
-    "Neues Menü: ein Sonnensystem über den ganzen Bildschirm, die Planeten sind weit verteilt und eine Sonne leuchtet in der Mitte",
-    "Klick auf einen Planeten und du fliegst hin. Einfach lostippen sucht",
-    "PvP-Schule: 31 Techniken als kleine 3D-Filme mit Tasten und Zeitlupe, von W-Tap bis Crystal, D-Tap, Mace und Speer",
-    "Bed Wars: alle Preise, Einkaufsliste, Ablauf einer Runde und wie du dein Bett schützt",
-    "Spielarten: Void erkennt, was du spielst, und zeigt dir den passenden Vorrat",
-    "Dein Schild sieht jetzt auch im Inventar, in Truhen und am Boden wie deiner aus"
+    "Neuer Planet Farbwelt: Farben vom ganzen Minecraft ändern, mit Welt, Items, Hand und Menüs",
+    "Alle Regler: Helligkeit, Kontrast, Sättigung, Klarheit, Schärfen, Dunst entfernen, Temperatur, Vignette und mehr",
+    "Einzelne Farben umdrehen: zum Beispiel rosa Gras und rosa Bäume",
+    "Kurven und Farbräder für Schatten, Mitten und helle Stellen",
+    "Hilfe für Farbenblinde: Rot, Grün, Blau oder gar keine Farben, mit Stärke",
+    "32 fertige Looks: Kino, Neon, Noir, Kirschblüten-Welt, Cyberpunk und mehr",
+    "Eigene Looks merken und als Code an Freunde schicken",
+    "Taste F9 schaltet die Farben an und aus"
   ],
-  "sign": "lYXnQIhQmQ3Sbsgy7cOZRN81SDNIA5ucKW0FXQq8dLjfw2I01bnbEBVNmhGT3gv73e8HikEBauyGbZA79BR6DQ==",
+  "sign": "ATngQFLJwhXy/P3A2Zh231cD+kY55pyzO09wDAa/4w9bo/xW250uugJW43sMluBGDWo641nNhOK1MSWM8i4+DQ==",
   "parts": [
-    "Void-17.0.0-teil1.bin",
-    "Void-17.0.0-teil2.bin",
-    "Void-17.0.0-teil3.bin",
-    "Void-17.0.0-teil4.bin",
-    "Void-17.0.0-teil5.bin"
+    "Void-17.1.0-teil1.bin",
+    "Void-17.1.0-teil2.bin",
+    "Void-17.1.0-teil3.bin",
+    "Void-17.1.0-teil4.bin",
+    "Void-17.1.0-teil5.bin"
   ]
 }
