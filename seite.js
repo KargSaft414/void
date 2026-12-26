@@ -15,6 +15,8 @@
     for (const [n, k] of found) put(n, 'text', n.data, n.data.replace(k, EN[k]))
     for (const e of all('[aria-label],[placeholder],meta[name=description]')) for (const a of ['aria-label', 'placeholder', 'content']) { const v = e.getAttribute(a); if (v in EN) put(e, a, v) }
     put(document.querySelector('title'), 'text', document.title)
+    // Bilder mit Text darin gibt es in beiden Sprachen
+    for (const e of all('img[data-en]')) { put(e, 'src', e.getAttribute('src'), e.dataset.en); put(e, 'alt', e.alt) }
   }
 
   // ---------- Farbe: dieselben acht wie im Launcher ----------
