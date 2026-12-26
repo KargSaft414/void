@@ -1,0 +1,24 @@
+{
+  "name": "void-launcher",
+  "version": "15.3.2",
+  "file": "Void-Setup.exe",
+  "sha256": "b8049573fe79e3648ade80114623491590300893682e518b3b329b84853bbff3",
+  "size": 109632034,
+  "news": [
+    "Repariert: Void startet nach dem Update wieder",
+    "Rang über dem Kopf: Leute mit Void sehen deinen Rang, und du siehst ihren",
+    "Replays: Schau dir jeden Kampf von oben noch mal an, mit Zeitlupe und deiner besten Combo (PvP, dann Replays)",
+    "Karte und Minikarte: Void merkt sich, wo du warst. Einschalten im Menü unter Karte",
+    "Suche: Tipp im Void-Menü einfach los und finde jeden Schalter, jede Seite und jedes Rezept",
+    "Spielerkarte: Dein Skin und deine Zahlen als Bild für Freunde. Klick im Launcher auf deinen Namen",
+    "Schematics: Autoplace setzt jetzt nur noch den Block, auf den du schaust"
+  ],
+  "sign": "jZETUT+NhVfceXQ5bWorwWRsIlEBjb3TsJnqx+PCZGxIig+uFejthHCl+RvwA/k6wFN1rWeMbwUYvOw6BX0AAw==",
+  "parts": [
+    "Void-15.3.2-teil1.bin",
+    "Void-15.3.2-teil2.bin",
+    "Void-15.3.2-teil3.bin",
+    "Void-15.3.2-teil4.bin",
+    "Void-15.3.2-teil5.bin"
+  ]
+}
