@@ -1,0 +1,19 @@
+{
+  "name": "void-launcher",
+  "version": "14.6.1",
+  "file": "Void-Setup.exe",
+  "sha256": "8cbd9e2f4e6a32e29bfb039963cb7dfa46cb33762213671224b728047d2f3512",
+  "size": 103021090,
+  "news": [
+    "Neu: Void holt sich Updates jetzt selbst aus dem Internet. Ein Klick auf den Update-Knopf genügt, auch bei deinen Freunden",
+    "Neu: Garderobe im Pixel-Stil mit 10.000 Kleidungsstücken und 1.200 kleinen Tieren (110 Arten)"
+  ],
+  "sign": "DAxKA4t07ISCOkRrdwbXCkOT7lv/t4uPuNl4lrrNVZGygj43cO/Yy22VMek/asxAGKW5X9N2Fmvu+Yfv5YlmAg==",
+  "parts": [
+    "Void-14.6.1-teil1.bin",
+    "Void-14.6.1-teil2.bin",
+    "Void-14.6.1-teil3.bin",
+    "Void-14.6.1-teil4.bin",
+    "Void-14.6.1-teil5.bin"
+  ]
+}
