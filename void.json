@@ -1,25 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "15.0.0",
+  "version": "15.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "beca6622c921bcc6a9b7ac39b263a916eedf6b16c34582257315663af48c1600",
-  "size": 107795843,
+  "sha256": "f655e261875bceba307615926216142226f0ab4697188225b5e3f0f1b04c7504",
+  "size": 108135292,
   "news": [
-    "Menüband in 3D: Planeten kreisen um den Strom, Lichtringe, Blitze und ein Urknall beim Öffnen",
-    "Asteroiden fliegen um das ganze Menüfenster, und jeder große Planet hat jetzt einen Mond",
-    "Neu: Rezepte. Über 1600 Stück mit Suche, auch Tränke. Du siehst, was dir noch fehlt",
-    "Im Inventar: Maus auf ein Item, R drücken, Rezept sehen. Rezepte kann man ans Bild heften",
-    "Neu: Werkzeuge mit Taschenrechner, Nether-Rechner, XP-Rechner, Timer, Stoppuhr und Notizen",
-    "Formen: Kreis, Kugel, Kuppel, Herz und mehr. Ein Klick stellt sie als Bauplan in die Welt",
-    "Wissen: Wo man Erze findet und welche Verzauberungen am besten sind",
-    "Warnung, bevor Werkzeug oder Rüstung kaputtgeht"
+    "Neu im Launcher: Skins. Aussuchen, vom Spieler holen, selbst bemalen und mit einem Klick anziehen",
+    "Acht eigene Void-Skins und deine Umhänge, alles in 3D zum Drehen",
+    "Neu: Anti-Leak. Blöcke verraten auf Bildern nicht mehr deine Koordinaten. Schalter unter Extras",
+    "Neuer Planet: Server. Schnellbefehle für jeden Server mit einem Klick",
+    "Ton und Anzeige, wenn dich jemand im Chat ruft oder dir privat schreibt",
+    "Deine Verbindung als Kurve, dazu die Spielerliste mit Suche",
+    "Auf Wunsch verbindet Void von allein neu, wenn du rausfliegst"
   ],
-  "sign": "cpUGDBihrNl3Qt7bv+ws+sXW8iogyZ+uG+4ZehvReu207KMUz/LSlvaPqaYMubix27BUOr0B1YvUux/2TK9BCA==",
+  "sign": "0MzllvNp8uGd57RlDpZDYDTD5+9plMpY8t63qNjMIg4p+I5BEqQ6O12/bo31dlZY034yXmJ//kIINs97aUz3CA==",
   "parts": [
-    "Void-15.0.0-teil1.bin",
-    "Void-15.0.0-teil2.bin",
-    "Void-15.0.0-teil3.bin",
-    "Void-15.0.0-teil4.bin",
-    "Void-15.0.0-teil5.bin"
+    "Void-15.1.0-teil1.bin",
+    "Void-15.1.0-teil2.bin",
+    "Void-15.1.0-teil3.bin",
+    "Void-15.1.0-teil4.bin",
+    "Void-15.1.0-teil5.bin"
   ]
 }
