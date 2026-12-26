@@ -1,21 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "17.3.0",
+  "version": "18.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "29dc6b92356a93835d89439ba366814003dbac006345f33b310fef886ec14260",
-  "size": 115124531,
+  "sha256": "5fbc48301fe64f156c07564bd05112c2e8290e64c9d11ee119c08b00104377fd",
+  "size": 115474946,
   "news": [
-    "100 Meme-Sounds: jetzt auch Patrick, Bonk, Traurige Geige, Kikeriki, Pew Pew, Klospülung und viele mehr",
-    "Jeder Sound geht jetzt bis zur doppelten Lautstärke",
-    "Stimme verstellen: Riese, Tief, Normal, Hoch oder Mäuschen",
-    "Neue Kamera mit Alt, Rüstungsfarben und Farbwelt sind auch dabei"
+    "Repariert: Waffen und Werkzeuge bekommen im Spiel jetzt wirklich deine Farbe",
+    "Rüstung: neuer Knopf „Auf alles legen“, ein zweiter Klick schaltet nichts mehr aus",
+    "Neues Menüband: links 6 Bereiche, oben alle Seiten nebeneinander, nichts mehr zum Scrollen",
+    "Mehr Platz im Menü für die Seiten",
+    "Neuer Planet Zauber: 147 3D-Effekte am Himmel, um dich, bei Treffern, Kills, Würfen und mehr",
+    "12 fertige Mischungen mit einem Klick, 16 Farben, alles mit Live-Vorschau",
+    "Freunde mit Void sehen deine Aura, deine Spur und deinen Kreis"
   ],
-  "sign": "VtdEb4+SoBSh029FQu/Wb5zltnXDq3BHVhovL2W7QWchkJcS5Z3PrOc2F10hkQl/ZcnOxyjfIOjk+vdv0l3FAw==",
+  "sign": "hgaDDtaThSzYLuoJAkjZFy37BCEGbiG/bZWpFy4Zi295FzqiTjiWzNrmFlEKXcwJpBJef51cqSz+5gwQBJylDg==",
   "parts": [
-    "Void-17.3.0-teil1.bin",
-    "Void-17.3.0-teil2.bin",
-    "Void-17.3.0-teil3.bin",
-    "Void-17.3.0-teil4.bin",
-    "Void-17.3.0-teil5.bin"
+    "Void-18.0.0-teil1.bin",
+    "Void-18.0.0-teil2.bin",
+    "Void-18.0.0-teil3.bin",
+    "Void-18.0.0-teil4.bin",
+    "Void-18.0.0-teil5.bin"
   ]
 }
