@@ -1,23 +1,22 @@
 {
   "name": "void-launcher",
-  "version": "16.1.0",
+  "version": "16.1.1",
   "file": "Void-Setup.exe",
-  "sha256": "d8d66bf737b7fbf651b2862ce65b2d3eafaeccac1d1250901d99d0004c619722",
-  "size": 111615628,
+  "sha256": "d61dae180f1affe1d24acca2e9e44a63271e72001c421591997b017b971805bc",
+  "size": 111616252,
   "news": [
-    "Schilde neu gemacht: größer, nicht mehr durchsichtig, mit Edelsteinen, Stacheln und Metallrand",
-    "24 Arten Flügel für Schilde. Beim Blocken gehen sie auf",
-    "Schilde schweben nicht mehr herum, du hältst sie richtig in der Hand",
-    "Größe und Flügel stellst du in der Garderobe ein",
-    "Live-Schutz ist nur an, solange du streamst oder in Discord deinen Bildschirm teilst",
-    "Der Wechsel geht sofort, ohne Ladebildschirm, und Bruchtiefenschiefer wird auch zu Stein"
+    "Schilde sind jetzt viel kleiner und nur noch ein Drittel so dick",
+    "Aus deiner Sicht ist der Schild klein unten in der Ecke, du siehst wieder alles",
+    "Beim Blocken bleibt das Fadenkreuz frei",
+    "Auch von hinten siehst du jetzt dein Design statt dunkles Holz",
+    "Größe in der Garderobe von 60 bis 160 Prozent, startet wieder bei 100"
   ],
-  "sign": "E33pq689g2DtFtEJ7s9PeNHqs60mTBb5S77c/4Qd691HvE+zqKSTD8gSgBUVSSb2d+jmP7JVBCHhUHgtX4RzDg==",
+  "sign": "NsKyz+nInV6MOxANKOi3fW6qyQwVhjy9LSCDWwls3iPbZEjVC0bA7iidbgNs8ubcC9IV6Xvy+usfWw3BRj8ODw==",
   "parts": [
-    "Void-16.1.0-teil1.bin",
-    "Void-16.1.0-teil2.bin",
-    "Void-16.1.0-teil3.bin",
-    "Void-16.1.0-teil4.bin",
-    "Void-16.1.0-teil5.bin"
+    "Void-16.1.1-teil1.bin",
+    "Void-16.1.1-teil2.bin",
+    "Void-16.1.1-teil3.bin",
+    "Void-16.1.1-teil4.bin",
+    "Void-16.1.1-teil5.bin"
   ]
 }
