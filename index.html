@@ -159,15 +159,20 @@ kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; 
 <style>
 #menue { background: #0c0817 }
 .kosmos { margin-bottom: 110px } .kosmos .lead { max-width: 62ch } .kosmos img { display: block; width: 100%; height: auto; margin-top: 34px; mix-blend-mode: lighten }
+.hoeren { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 50px 70px; align-items: center; margin-bottom: 110px } #toene { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px } #toene button { position: relative; overflow: hidden; display: grid; gap: 12px; padding: 14px 15px; min-height: 84px; border-radius: 16px; background: var(--face); text-align: left; font-weight: 600; transition: background .15s } #toene button:hover { background: #ffffff1c } #toene span { display: flex; align-items: center; gap: 2px; height: 26px } #toene i { flex: 1; border-radius: 2px; background: var(--accent); opacity: .55 } #toene button.on { background: var(--accent); color: var(--on); box-shadow: 0 0 44px var(--accent) } #toene .on i { background: var(--on); opacity: .9 }
 .keys { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 50px 70px; align-items: center; margin-bottom: 90px }
 #pad { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 420px; margin: auto; width: 100%; user-select: none; touch-action: manipulation } #pad button { min-height: 76px; border-radius: 14px; background: #ffffff12; font: 500 24px Jost; transition: background .06s, box-shadow .06s; grid-column: span 2 } #pad .m { grid-column: span 3; font-size: 18px } #pad .s { grid-column: 1 / -1; min-height: 46px } #pad .down { background: var(--accent); color: var(--on); box-shadow: 0 0 44px var(--accent) } #pad small { display: block; font: 500 14px Figtree; opacity: .75 }
 #pad .gap { grid-column: span 2 }
 .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 34px 50px; margin: 0; padding: 0; list-style: none } .list li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 16px } .list i { width: 26px; height: 26px; margin-top: 3px; background: var(--accent); mask: var(--i) center / contain no-repeat; -webkit-mask: var(--i) center / contain no-repeat } .list p { color: var(--dust); font-size: 16px; margin-top: 5px } .list h3 { font-size: 21px }
-@media (max-width: 860px) { .keys { grid-template-columns: minmax(0, 1fr) } }
+@media (max-width: 860px) { .keys, .hoeren { grid-template-columns: minmax(0, 1fr) } }
 </style>
 <section id="menue">
   <div class="kosmos"><h2>Ein Menü wie ein Weltall</h2><p class="lead">Jede Seite ist ein Planet. Sie kreisen um einen Strom aus Gas, der in das schwarze Loch im Logo fließt. Dazu gehören 1.600 Rezepte mit Suche, ein Taschenrechner, Baupläne, ein PvP-Tagebuch, Timer und Notizen.</p>
     <img src="bild/menue.webp" data-en="bild/menue-en.webp" width="1834" height="1070" loading="lazy" alt="Das Void-Menü im Spiel: links die Planeten, rechts der Taschenrechner"></div>
+  <div class="hoeren">
+    <div><h2>So klingt dein Kill</h2><p class="lead">Tipp auf einen Ton. Im Spiel gibt es 38 davon, für Kills, Treffer, Krits, Totems und Siege. Im Launcher machst du aus jedem Lied, jedem Meme und deiner Stimme einen eigenen.</p></div>
+    <div id="toene"></div>
+  </div>
   <div class="keys">
     <div><h2>Drück W A S D</h2><p class="lead">So sieht deine Tasten-Anzeige im Spiel aus. Klick auch mal schnell mit der Maus, dann siehst du deine CPS. Dazu gibt es Anzeigen für Combo, Reichweite, Ping, Rüstung, Tränke und mehr. Alles lässt sich verschieben und färben.</p></div>
     <div id="pad"><span class="gap"></span><button data-k="KeyW">W</button><span class="gap"></span><button data-k="KeyA">A</button><button data-k="KeyS">S</button><button data-k="KeyD">D</button><button class="m" data-m="0">Links<small>0 CPS</small></button><button class="m" data-m="2">Rechts<small>0 CPS</small></button><button class="s" data-k="Space" aria-label="Leertaste"></button></div>
@@ -209,7 +214,7 @@ footer { position: absolute; inset: auto var(--pad) 24px; color: var(--dust); fo
 </section>
 </main>
 <script src="loch.js"></script>
-<script src="sprache.js?v=1501"></script>
-<script src="seite.js?v=1501"></script>
+<script src="sprache.js?v=1520"></script>
+<script src="seite.js?v=1520"></script>
 </body>
 </html>

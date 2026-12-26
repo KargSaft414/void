@@ -1,24 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "15.1.0",
+  "version": "15.2.0",
   "file": "Void-Setup.exe",
-  "sha256": "f655e261875bceba307615926216142226f0ab4697188225b5e3f0f1b04c7504",
-  "size": 108135292,
+  "sha256": "d5af56a58dfbed6f22ce4cc9de5b17d8b1a7004a2221363b0a19820fb71ec8e4",
+  "size": 109157282,
   "news": [
-    "Neu im Launcher: Skins. Aussuchen, vom Spieler holen, selbst bemalen und mit einem Klick anziehen",
-    "Acht eigene Void-Skins und deine Umhänge, alles in 3D zum Drehen",
-    "Neu: Anti-Leak. Blöcke verraten auf Bildern nicht mehr deine Koordinaten. Schalter unter Extras",
-    "Neuer Planet: Server. Schnellbefehle für jeden Server mit einem Klick",
-    "Ton und Anzeige, wenn dich jemand im Chat ruft oder dir privat schreibt",
-    "Deine Verbindung als Kurve, dazu die Spielerliste mit Suche",
-    "Auf Wunsch verbindet Void von allein neu, wenn du rausfliegst"
+    "Kill-Sounds: 38 eigene Töne für Kill, Treffer, Krit, Tod, Totem und Sieg",
+    "Sound-Studio im Launcher: Zieh Lieder, Memes oder Videos rein oder nimm deine Stimme auf",
+    "Neues Kill-Banner mit 7 Zeichen, Doppelkill, Dreifachkill und mehr",
+    "Kill-Foto: Void macht bei jedem Kill von selbst ein Bild, wenn du willst",
+    "Schematics mit einem Stock ziehen, schieben und drehen",
+    "Rechtsklick auf eine Lücke halten, und die richtigen Blöcke kommen von selbst",
+    "Kills zählen jetzt auch auf Servern, auf denen der Gegner nicht umfällt",
+    "Updates gehen jetzt auch, wenn auf C: kaum Platz ist"
   ],
-  "sign": "0MzllvNp8uGd57RlDpZDYDTD5+9plMpY8t63qNjMIg4p+I5BEqQ6O12/bo31dlZY034yXmJ//kIINs97aUz3CA==",
+  "sign": "0sPDFePRnELYDwnr5Ju25doirEXlX1zwCQ7qJJHE4FTNdHv+fnbi36+4I5gswJjHULyeAK/Jwj18CsXFwjjCDw==",
   "parts": [
-    "Void-15.1.0-teil1.bin",
-    "Void-15.1.0-teil2.bin",
-    "Void-15.1.0-teil3.bin",
-    "Void-15.1.0-teil4.bin",
-    "Void-15.1.0-teil5.bin"
+    "Void-15.2.0-teil1.bin",
+    "Void-15.2.0-teil2.bin",
+    "Void-15.2.0-teil3.bin",
+    "Void-15.2.0-teil4.bin",
+    "Void-15.2.0-teil5.bin"
   ]
 }
