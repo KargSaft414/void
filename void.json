@@ -1,24 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "14.8.1",
+  "version": "14.9.0",
   "file": "Void-Setup.exe",
-  "sha256": "91383310912380e0bf1044638043b8afd204397874265d84bc4bdd00cbe71679",
-  "size": 107002731,
+  "sha256": "bb59fa1a08a4566377603f7766f522ba5423c3f90804e0777f9abdf0e57e793a",
+  "size": 107298130,
   "news": [
-    "Repariert: Die Namen im Menü stehen wieder direkt neben ihren Planeten",
-    "Das Menü ist jetzt ein Weltall: Jede Seite ist ein Planet, ein leuchtender Strom fließt ins schwarze Loch",
-    "Klick aufs schwarze Loch: Sternenkarte in 3D zum Drehen, Zoomen und Hinfliegen",
-    "Neue Seite Schematics: Baupläne laden, ansehen, hinstellen, drehen und spiegeln",
-    "Autoplace (Taste O) baut den Plan, der richtige Block kommt von allein in die Hand",
-    "Dein Tier kann einen Namen haben, er schwebt über ihm",
-    "Tier-Emotes (Taste U) und Kleidung für Tiere"
+    "Neue Seite PvP: Jeder Kampf bekommt eine Note, dazu ein Tipp, was du besser machen kannst",
+    "Duell-Balken, Schlag-Ring ums Fadenkreuz und Totem-Warnung im Kampf",
+    "Training im Menü: Zielen, Reaktion und Klicks mit deinen Rekorden",
+    "Updates gehen jetzt auch beim Spielen: Update drücken, weiterspielen, und nach dem Spiel kommt es von allein",
+    "Das Menü ist ein Weltall: Jede Seite ist ein Planet, mit Sternenkarte im schwarzen Loch",
+    "Schematics: Baupläne laden, hinstellen und mit Autoplace (Taste O) bauen",
+    "Gib deinem Tier einen Namen, dazu Tier-Emotes (Taste U) und Tierkleidung"
   ],
-  "sign": "U420AaB4UDEnw/S36huKjZqjNrfCr2xaITlaPkJYdbDYBz/DC/sAMoSAH1RZMjd8iAEj/Ercy7lulv6D4RcsAw==",
+  "sign": "myPoNhMONMYjNJ6MT4QAQBm0byRAQRjbxFNkp9G6BB7qPhi6hkL36pGw/2GtLqOWLyBRtwuyion9OPhrpHk/BA==",
   "parts": [
-    "Void-14.8.1-teil1.bin",
-    "Void-14.8.1-teil2.bin",
-    "Void-14.8.1-teil3.bin",
-    "Void-14.8.1-teil4.bin",
-    "Void-14.8.1-teil5.bin"
+    "Void-14.9.0-teil1.bin",
+    "Void-14.9.0-teil2.bin",
+    "Void-14.9.0-teil3.bin",
+    "Void-14.9.0-teil4.bin",
+    "Void-14.9.0-teil5.bin"
   ]
 }
