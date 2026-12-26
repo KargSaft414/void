@@ -1,25 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "17.1.0",
+  "version": "17.2.0",
   "file": "Void-Setup.exe",
-  "sha256": "45ea664daa11e6687edb45ba9369903b42de5dcde175e2cf947ff1e3417ad12c",
-  "size": 113286823,
+  "sha256": "d6ef1ffdf47168d564f4556055098faf6d073399f33db168e247b04c570d3fc4",
+  "size": 114270950,
   "news": [
-    "Neuer Planet Farbwelt: Farben vom ganzen Minecraft ändern, mit Welt, Items, Hand und Menüs",
-    "Alle Regler: Helligkeit, Kontrast, Sättigung, Klarheit, Schärfen, Dunst entfernen, Temperatur, Vignette und mehr",
-    "Einzelne Farben umdrehen: zum Beispiel rosa Gras und rosa Bäume",
-    "Kurven und Farbräder für Schatten, Mitten und helle Stellen",
-    "Hilfe für Farbenblinde: Rot, Grün, Blau oder gar keine Farben, mit Stärke",
-    "32 fertige Looks: Kino, Neon, Noir, Kirschblüten-Welt, Cyberpunk und mehr",
-    "Eigene Looks merken und als Code an Freunde schicken",
-    "Taste F9 schaltet die Farben an und aus"
+    "Rüstung umfärben: 24 Farben, 8 Muster und 1000 Designs, auch für jedes Teil einzeln",
+    "Waffen und Werkzeuge bekommen auf Wunsch dieselbe Farbe",
+    "Neue Kamera: Alt drücken schaltet zwischen rechts, links und der Seite um",
+    "Alt halten und am Mausrad drehen ändert das Sichtfeld",
+    "50 lustige Meme-Sounds für Kills und mehr, zum Beispiel Papa Frita, Quietsche-Ente und Traurige Tröte",
+    "Freunde mit Void sehen deine Rüstungsfarbe",
+    "Neuer Planet Kamera mit Vorschau, Abstand und Höhe"
   ],
-  "sign": "ATngQFLJwhXy/P3A2Zh231cD+kY55pyzO09wDAa/4w9bo/xW250uugJW43sMluBGDWo641nNhOK1MSWM8i4+DQ==",
+  "sign": "5hPxKM1aVQcNoib8i238Ip4GpnexNv+m4jxXOZgSqbRY7ApAFQzXfXUgrRDPQVoLsnv54LKK/JzK3FGxd5oKDQ==",
   "parts": [
-    "Void-17.1.0-teil1.bin",
-    "Void-17.1.0-teil2.bin",
-    "Void-17.1.0-teil3.bin",
-    "Void-17.1.0-teil4.bin",
-    "Void-17.1.0-teil5.bin"
+    "Void-17.2.0-teil1.bin",
+    "Void-17.2.0-teil2.bin",
+    "Void-17.2.0-teil3.bin",
+    "Void-17.2.0-teil4.bin",
+    "Void-17.2.0-teil5.bin"
   ]
 }
