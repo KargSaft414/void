@@ -1,24 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "15.3.2",
+  "version": "15.4.0",
   "file": "Void-Setup.exe",
-  "sha256": "b8049573fe79e3648ade80114623491590300893682e518b3b329b84853bbff3",
-  "size": 109632034,
+  "sha256": "32fdb1ca1e2d008413b0afcf6a3b69ea67be4c36605c6f57d98a033112a78a40",
+  "size": 109652115,
   "news": [
-    "Repariert: Void startet nach dem Update wieder",
-    "Rang über dem Kopf: Leute mit Void sehen deinen Rang, und du siehst ihren",
-    "Replays: Schau dir jeden Kampf von oben noch mal an, mit Zeitlupe und deiner besten Combo (PvP, dann Replays)",
-    "Karte und Minikarte: Void merkt sich, wo du warst. Einschalten im Menü unter Karte",
-    "Suche: Tipp im Void-Menü einfach los und finde jeden Schalter, jede Seite und jedes Rezept",
-    "Spielerkarte: Dein Skin und deine Zahlen als Bild für Freunde. Klick im Launcher auf deinen Namen",
-    "Schematics: Autoplace setzt jetzt nur noch den Block, auf den du schaust"
+    "Zeichen setzen: Markier mit einer Taste, wo du hinschaust. Freunde auf demselben Server sehen es (Taste Y, auf englischer Tastatur Z)",
+    "Halt die Taste gedrückt und beweg die Maus: Treffen, Beute, Hilfe oder Gegner",
+    "VS-Karte: Wenn ein Duell anfängt, siehst du Rang und Stand zwischen euch",
+    "Rivalen: Gegen wen du gewinnst und gegen wen nicht (PvP, dann Rivalen)",
+    "Eigenes Profil je Server: Void lädt es beim Betreten von allein (Seite Server)",
+    "Rang und Effekte kommen bei Freunden jetzt zuverlässiger an"
   ],
-  "sign": "jZETUT+NhVfceXQ5bWorwWRsIlEBjb3TsJnqx+PCZGxIig+uFejthHCl+RvwA/k6wFN1rWeMbwUYvOw6BX0AAw==",
+  "sign": "9JPUTTNHdG5N8IVm4pTl/dXR3BtKjHBRrVfjDKHKLgHiusWYXx19cVMXjhBsQbBs0axLJ4Iuj6I6b3SVYSaXAA==",
   "parts": [
-    "Void-15.3.2-teil1.bin",
-    "Void-15.3.2-teil2.bin",
-    "Void-15.3.2-teil3.bin",
-    "Void-15.3.2-teil4.bin",
-    "Void-15.3.2-teil5.bin"
+    "Void-15.4.0-teil1.bin",
+    "Void-15.4.0-teil2.bin",
+    "Void-15.4.0-teil3.bin",
+    "Void-15.4.0-teil4.bin",
+    "Void-15.4.0-teil5.bin"
   ]
 }
