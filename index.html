@@ -134,7 +134,7 @@ input[type=range]::-webkit-slider-thumb { appearance: none; width: 26px; height:
   <div class="feats">
     <div><h3>Jeden Tag neu</h3><p>Drei Aufgaben am Tag. Eine davon schaffst du immer ohne Kampf, zum Beispiel 3.000 Meter laufen.</p></div>
     <div><h3>28 Erfolge</h3><p>„Auf der letzten Rille“ gibt es, wenn du mit höchstens zwei Herzen gewinnst.</p></div>
-    <div><h3>Nur für dich</h3><p>Level und Zahlen liegen nur auf deinem PC. Es gibt keine Rangliste und kein Konto.</p></div>
+    <div><h3>Nur für dich</h3><p>Deine Zahlen liegen nur auf deinem PC. Andere mit Void sehen über deinem Kopf nur deinen Rang, und das kannst du ausschalten.</p></div>
   </div>
 </section>
 
@@ -164,6 +164,8 @@ kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; 
 #pad { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 420px; margin: auto; width: 100%; user-select: none; touch-action: manipulation } #pad button { min-height: 76px; border-radius: 14px; background: #ffffff12; font: 500 24px Jost; transition: background .06s, box-shadow .06s; grid-column: span 2 } #pad .m { grid-column: span 3; font-size: 18px } #pad .s { grid-column: 1 / -1; min-height: 46px } #pad .down { background: var(--accent); color: var(--on); box-shadow: 0 0 44px var(--accent) } #pad small { display: block; font: 500 14px Figtree; opacity: .75 }
 #pad .gap { grid-column: span 2 }
 .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 34px 50px; margin: 0; padding: 0; list-style: none } .list li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 16px } .list i { width: 26px; height: 26px; margin-top: 3px; background: var(--accent); mask: var(--i) center / contain no-repeat; -webkit-mask: var(--i) center / contain no-repeat } .list p { color: var(--dust); font-size: 16px; margin-top: 5px } .list h3 { font-size: 21px }
+.kampf { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px 60px; align-items: center; margin-bottom: 120px } .kampf figure { margin: 0 } .kampf img { display: block; width: 100%; height: auto; border-radius: 18px } .kampf figcaption { margin-top: 18px } .kampf figcaption p { color: var(--dust); font-size: 16px; margin-top: 5px } .kampf h3 { font-size: 21px } .kampf figure:nth-of-type(n+2) { align-self: start } .kampf figure:nth-of-type(2) img, .kampf figure:nth-of-type(3) img { aspect-ratio: 5 / 3; object-fit: cover }
+@media (max-width: 860px) { .kampf { grid-template-columns: minmax(0, 1fr); gap: 34px } }
 @media (max-width: 860px) { .keys, .hoeren { grid-template-columns: minmax(0, 1fr) } }
 </style>
 <section id="menue">
@@ -172,6 +174,12 @@ kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; 
   <div class="hoeren">
     <div><h2>So klingt dein Kill</h2><p class="lead">Tipp auf einen Ton. Im Spiel gibt es 38 davon, für Kills, Treffer, Krits, Totems und Siege. Im Launcher machst du aus jedem Lied, jedem Meme und deiner Stimme einen eigenen.</p></div>
     <div id="toene"></div>
+  </div>
+  <div class="kampf">
+    <figure class="gross"><img src="bild/replay.webp" data-en="bild/replay-en.webp" width="1260" height="756" loading="lazy" alt="Ein Kampf als Replay, von schräg oben gesehen, mit Zeitleiste"></figure>
+    <div><h2>Schau dir deinen Kampf noch mal an</h2><p class="lead">Void schreibt jeden Kampf mit. Danach drehst du dich um euch beide herum, spulst zurück und siehst deine beste Combo in Zeitlupe.</p></div>
+    <figure><img src="bild/karte.webp" data-en="bild/karte-en.webp" width="1260" height="756" loading="lazy" alt="Die große Karte mit Wegpunkten"><figcaption><h3>Karte und Minikarte</h3><p>Void merkt sich, wo du schon warst. Andere Spieler zeigt die Karte nicht, das wäre unfair.</p></figcaption></figure>
+    <figure><img src="bild/spielerkarte.webp" data-en="bild/spielerkarte-en.webp" width="1200" height="675" loading="lazy" alt="Eine Spielerkarte mit Skin, Rang und Zahlen"><figcaption><h3>Deine Spielerkarte</h3><p>Dein Skin, dein Rang und deine echten Zahlen als Bild. Zum Verschicken an deine Freunde.</p></figcaption></figure>
   </div>
   <div class="keys">
     <div><h2>Drück W A S D</h2><p class="lead">So sieht deine Tasten-Anzeige im Spiel aus. Klick auch mal schnell mit der Maus, dann siehst du deine CPS. Dazu gibt es Anzeigen für Combo, Reichweite, Ping, Rüstung, Tränke und mehr. Alles lässt sich verschieben und färben.</p></div>
@@ -214,7 +222,7 @@ footer { position: absolute; inset: auto var(--pad) 24px; color: var(--dust); fo
 </section>
 </main>
 <script src="loch.js"></script>
-<script src="sprache.js?v=1520"></script>
-<script src="seite.js?v=1520"></script>
+<script src="sprache.js?v=1530"></script>
+<script src="seite.js?v=1530"></script>
 </body>
 </html>

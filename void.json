@@ -1,25 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "15.2.0",
+  "version": "15.3.0",
   "file": "Void-Setup.exe",
-  "sha256": "d5af56a58dfbed6f22ce4cc9de5b17d8b1a7004a2221363b0a19820fb71ec8e4",
-  "size": 109157282,
+  "sha256": "6d24c3f99e35456c4b85ec4c9da13eb6deebc5768b1999895349d3614b6b694a",
+  "size": 109631468,
   "news": [
-    "Kill-Sounds: 38 eigene Töne für Kill, Treffer, Krit, Tod, Totem und Sieg",
-    "Sound-Studio im Launcher: Zieh Lieder, Memes oder Videos rein oder nimm deine Stimme auf",
-    "Neues Kill-Banner mit 7 Zeichen, Doppelkill, Dreifachkill und mehr",
-    "Kill-Foto: Void macht bei jedem Kill von selbst ein Bild, wenn du willst",
-    "Schematics mit einem Stock ziehen, schieben und drehen",
-    "Rechtsklick auf eine Lücke halten, und die richtigen Blöcke kommen von selbst",
-    "Kills zählen jetzt auch auf Servern, auf denen der Gegner nicht umfällt",
-    "Updates gehen jetzt auch, wenn auf C: kaum Platz ist"
+    "Rang über dem Kopf: Leute mit Void sehen deinen Rang, und du siehst ihren",
+    "Replays: Schau dir jeden Kampf von oben noch mal an, mit Zeitlupe und deiner besten Combo (PvP, dann Replays)",
+    "Karte und Minikarte: Void merkt sich, wo du warst. Einschalten im Menü unter Karte",
+    "Suche: Tipp im Void-Menü einfach los und finde jeden Schalter, jede Seite und jedes Rezept",
+    "Spielerkarte: Dein Skin und deine Zahlen als Bild für Freunde. Klick im Launcher auf deinen Namen",
+    "Schematics: Autoplace setzt jetzt nur noch den Block, auf den du schaust",
+    "Neue Anzeigen: Abklingzeiten für Perle und Schild, dazu ein Totem-Zähler",
+    "Wer will, schreibt nach dem Sieg von allein gg in den Chat (Seite Server)"
   ],
-  "sign": "0sPDFePRnELYDwnr5Ju25doirEXlX1zwCQ7qJJHE4FTNdHv+fnbi36+4I5gswJjHULyeAK/Jwj18CsXFwjjCDw==",
+  "sign": "kAGh/d56nnbNJpZ0GOXs8BFBkQLW17IEXkkO2z0MoGkXnNF/FZ39HGrY+VRVh59PXwLXVhJvvhlFt3n9tnL6Cw==",
   "parts": [
-    "Void-15.2.0-teil1.bin",
-    "Void-15.2.0-teil2.bin",
-    "Void-15.2.0-teil3.bin",
-    "Void-15.2.0-teil4.bin",
-    "Void-15.2.0-teil5.bin"
+    "Void-15.3.0-teil1.bin",
+    "Void-15.3.0-teil2.bin",
+    "Void-15.3.0-teil3.bin",
+    "Void-15.3.0-teil4.bin",
+    "Void-15.3.0-teil5.bin"
   ]
 }
