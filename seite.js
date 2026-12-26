@@ -181,3 +181,6 @@
   for (const b of $('lang').children) b.onclick = () => speak(b.dataset.l, true)
   speak(lang)
 }
+
+// Wer wenig Bewegung will, sieht ein stehendes Bild. Sonst läuft der Film nur, wenn man ihn sieht
+{ const v = document.querySelector('#umhaenge video'), still = matchMedia('(prefers-reduced-motion: reduce)'); new IntersectionObserver(e => { if (e[0].isIntersecting && !still.matches) v.play().catch(() => {}); else v.pause() }, { rootMargin: '200px' }).observe(v) }
