@@ -158,6 +158,7 @@ kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; 
 
 <style>
 #menue { background: #0c0817 }
+.kosmos { margin-bottom: 110px } .kosmos .lead { max-width: 62ch } .kosmos img { display: block; width: 100%; height: auto; margin-top: 34px; mix-blend-mode: lighten }
 .keys { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 50px 70px; align-items: center; margin-bottom: 90px }
 #pad { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 420px; margin: auto; width: 100%; user-select: none; touch-action: manipulation } #pad button { min-height: 76px; border-radius: 14px; background: #ffffff12; font: 500 24px Jost; transition: background .06s, box-shadow .06s; grid-column: span 2 } #pad .m { grid-column: span 3; font-size: 18px } #pad .s { grid-column: 1 / -1; min-height: 46px } #pad .down { background: var(--accent); color: var(--on); box-shadow: 0 0 44px var(--accent) } #pad small { display: block; font: 500 14px Figtree; opacity: .75 }
 #pad .gap { grid-column: span 2 }
@@ -165,6 +166,8 @@ kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; 
 @media (max-width: 860px) { .keys { grid-template-columns: minmax(0, 1fr) } }
 </style>
 <section id="menue">
+  <div class="kosmos"><h2>Ein Menü wie ein Weltall</h2><p class="lead">Jede Seite ist ein Planet. Sie kreisen um einen Strom aus Gas, der in das schwarze Loch im Logo fließt. Dazu gehören 1.600 Rezepte mit Suche, ein Taschenrechner, Baupläne, ein PvP-Tagebuch, Timer und Notizen.</p>
+    <img src="bild/menue.webp" width="1834" height="1070" loading="lazy" alt="Das Void-Menü im Spiel: links die Planeten, rechts der Taschenrechner"></div>
   <div class="keys">
     <div><h2>Drück W A S D</h2><p class="lead">So sieht deine Tasten-Anzeige im Spiel aus. Klick auch mal schnell mit der Maus, dann siehst du deine CPS. Dazu gibt es Anzeigen für Combo, Reichweite, Ping, Rüstung, Tränke und mehr. Alles lässt sich verschieben und färben.</p></div>
     <div id="pad"><span class="gap"></span><button data-k="KeyW">W</button><span class="gap"></span><button data-k="KeyA">A</button><button data-k="KeyS">S</button><button data-k="KeyD">D</button><button class="m" data-m="0">Links<small>0 CPS</small></button><button class="m" data-m="2">Rechts<small>0 CPS</small></button><button class="s" data-k="Space" aria-label="Leertaste"></button></div>
