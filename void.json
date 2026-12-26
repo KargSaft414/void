@@ -1,23 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "15.4.0",
+  "version": "15.5.0",
   "file": "Void-Setup.exe",
-  "sha256": "32fdb1ca1e2d008413b0afcf6a3b69ea67be4c36605c6f57d98a033112a78a40",
-  "size": 109652115,
+  "sha256": "c5092e50d97f3c439e741992245a5190fe6466771130f33a3277b05a304b6e06",
+  "size": 109689967,
   "news": [
-    "Zeichen setzen: Markier mit einer Taste, wo du hinschaust. Freunde auf demselben Server sehen es (Taste Y, auf englischer Tastatur Z)",
-    "Halt die Taste gedrückt und beweg die Maus: Treffen, Beute, Hilfe oder Gegner",
-    "VS-Karte: Wenn ein Duell anfängt, siehst du Rang und Stand zwischen euch",
-    "Rivalen: Gegen wen du gewinnst und gegen wen nicht (PvP, dann Rivalen)",
-    "Eigenes Profil je Server: Void lädt es beim Betreten von allein (Seite Server)",
-    "Rang und Effekte kommen bei Freunden jetzt zuverlässiger an"
+    "Schematics: Blöcke lassen sich jetzt auch an Trichter, Kisten und Öfen setzen",
+    "Neuer Schalter „Überall setzen“: Blöcke gehen auch dorthin, wo daneben noch nichts steht",
+    "Geht es mal nicht, sagt Void dir warum, und der richtige Block zum Anfangen leuchtet",
+    "Durchsichtige Blöcke verdecken deine Leiste nicht mehr und verblassen, wenn du durch sie läufst",
+    "Live-Schutz geht von selbst an, wenn OBS, Streamlabs oder TikTok LIVE Studio läuft, oder mit F10",
+    "Das Menü läuft viel flüssiger"
   ],
-  "sign": "9JPUTTNHdG5N8IVm4pTl/dXR3BtKjHBRrVfjDKHKLgHiusWYXx19cVMXjhBsQbBs0axLJ4Iuj6I6b3SVYSaXAA==",
+  "sign": "FoUMxdrEjAaDblU7c2Y+KB9EW2zf4TEU58okMAhAnAkOzDbBMHnGQO+JLbqvnkqX/yh623t+qsar3KvrwcGaAA==",
   "parts": [
-    "Void-15.4.0-teil1.bin",
-    "Void-15.4.0-teil2.bin",
-    "Void-15.4.0-teil3.bin",
-    "Void-15.4.0-teil4.bin",
-    "Void-15.4.0-teil5.bin"
+    "Void-15.5.0-teil1.bin",
+    "Void-15.5.0-teil2.bin",
+    "Void-15.5.0-teil3.bin",
+    "Void-15.5.0-teil4.bin",
+    "Void-15.5.0-teil5.bin"
   ]
 }
