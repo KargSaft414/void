@@ -1,22 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "16.1.1",
+  "version": "17.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "d61dae180f1affe1d24acca2e9e44a63271e72001c421591997b017b971805bc",
-  "size": 111616252,
+  "sha256": "093d14c3c0d1ef3a22218a6f634f7b65a5e009cbfd258c3a3894e4a68e2323eb",
+  "size": 112780524,
   "news": [
-    "Schilde sind jetzt viel kleiner und nur noch ein Drittel so dick",
-    "Aus deiner Sicht ist der Schild klein unten in der Ecke, du siehst wieder alles",
-    "Beim Blocken bleibt das Fadenkreuz frei",
-    "Auch von hinten siehst du jetzt dein Design statt dunkles Holz",
-    "Größe in der Garderobe von 60 bis 160 Prozent, startet wieder bei 100"
+    "Neues Menü: ein Sonnensystem über den ganzen Bildschirm, die Planeten sind weit verteilt und eine Sonne leuchtet in der Mitte",
+    "Klick auf einen Planeten und du fliegst hin. Einfach lostippen sucht",
+    "PvP-Schule: 31 Techniken als kleine 3D-Filme mit Tasten und Zeitlupe, von W-Tap bis Crystal, D-Tap, Mace und Speer",
+    "Bed Wars: alle Preise, Einkaufsliste, Ablauf einer Runde und wie du dein Bett schützt",
+    "Spielarten: Void erkennt, was du spielst, und zeigt dir den passenden Vorrat",
+    "Dein Schild sieht jetzt auch im Inventar, in Truhen und am Boden wie deiner aus"
   ],
-  "sign": "NsKyz+nInV6MOxANKOi3fW6qyQwVhjy9LSCDWwls3iPbZEjVC0bA7iidbgNs8ubcC9IV6Xvy+usfWw3BRj8ODw==",
+  "sign": "lYXnQIhQmQ3Sbsgy7cOZRN81SDNIA5ucKW0FXQq8dLjfw2I01bnbEBVNmhGT3gv73e8HikEBauyGbZA79BR6DQ==",
   "parts": [
-    "Void-16.1.1-teil1.bin",
-    "Void-16.1.1-teil2.bin",
-    "Void-16.1.1-teil3.bin",
-    "Void-16.1.1-teil4.bin",
-    "Void-16.1.1-teil5.bin"
+    "Void-17.0.0-teil1.bin",
+    "Void-17.0.0-teil2.bin",
+    "Void-17.0.0-teil3.bin",
+    "Void-17.0.0-teil4.bin",
+    "Void-17.0.0-teil5.bin"
   ]
 }
