@@ -1,24 +1,21 @@
 {
   "name": "void-launcher",
-  "version": "17.2.0",
+  "version": "17.3.0",
   "file": "Void-Setup.exe",
-  "sha256": "d6ef1ffdf47168d564f4556055098faf6d073399f33db168e247b04c570d3fc4",
-  "size": 114270950,
+  "sha256": "29dc6b92356a93835d89439ba366814003dbac006345f33b310fef886ec14260",
+  "size": 115124531,
   "news": [
-    "Rüstung umfärben: 24 Farben, 8 Muster und 1000 Designs, auch für jedes Teil einzeln",
-    "Waffen und Werkzeuge bekommen auf Wunsch dieselbe Farbe",
-    "Neue Kamera: Alt drücken schaltet zwischen rechts, links und der Seite um",
-    "Alt halten und am Mausrad drehen ändert das Sichtfeld",
-    "50 lustige Meme-Sounds für Kills und mehr, zum Beispiel Papa Frita, Quietsche-Ente und Traurige Tröte",
-    "Freunde mit Void sehen deine Rüstungsfarbe",
-    "Neuer Planet Kamera mit Vorschau, Abstand und Höhe"
+    "100 Meme-Sounds: jetzt auch Patrick, Bonk, Traurige Geige, Kikeriki, Pew Pew, Klospülung und viele mehr",
+    "Jeder Sound geht jetzt bis zur doppelten Lautstärke",
+    "Stimme verstellen: Riese, Tief, Normal, Hoch oder Mäuschen",
+    "Neue Kamera mit Alt, Rüstungsfarben und Farbwelt sind auch dabei"
   ],
-  "sign": "5hPxKM1aVQcNoib8i238Ip4GpnexNv+m4jxXOZgSqbRY7ApAFQzXfXUgrRDPQVoLsnv54LKK/JzK3FGxd5oKDQ==",
+  "sign": "VtdEb4+SoBSh029FQu/Wb5zltnXDq3BHVhovL2W7QWchkJcS5Z3PrOc2F10hkQl/ZcnOxyjfIOjk+vdv0l3FAw==",
   "parts": [
-    "Void-17.2.0-teil1.bin",
-    "Void-17.2.0-teil2.bin",
-    "Void-17.2.0-teil3.bin",
-    "Void-17.2.0-teil4.bin",
-    "Void-17.2.0-teil5.bin"
+    "Void-17.3.0-teil1.bin",
+    "Void-17.3.0-teil2.bin",
+    "Void-17.3.0-teil3.bin",
+    "Void-17.3.0-teil4.bin",
+    "Void-17.3.0-teil5.bin"
   ]
 }
