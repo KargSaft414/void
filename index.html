@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Void, der Minecraft-Launcher</title>
+<meta name="claude:search" content="Webseite für Void, einen inoffiziellen Minecraft-Launcher mit eigenem Menü im Spiel. Man lädt das Setup herunter, stöbert durch 3.500 Effekte, probiert Ränge, Autominer und Tasten-Anzeige aus. Dunkle Weltraum-Seite mit einem berechneten schwarzen Loch.">
+<meta name="description" content="Void ist ein Minecraft-Launcher mit Garderobe, 3.500 Effekten und einem Menü im Spiel. Für Windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07050c">
+<link rel="alternate" hreflang="de" href="?lang=de"><link rel="alternate" hreflang="en" href="?lang=en">
+<meta property="og:title" content="Void, der Minecraft-Launcher">
+<meta property="og:description" content="3.500 Effekte, 10 Ränge und ein Menü im Spiel.">
+<meta property="og:image" content="https://kargsaft414.github.io/void/bild/loch.jpg">
+<link rel="icon" href="bild/zeichen.png">
+<link rel="preload" href="schrift/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: Jost; src: url(schrift/jost-latin-wght-normal.woff2); font-weight: 100 900; font-display: swap }
+@font-face { font-family: Figtree; src: url(schrift/figtree-latin-wght-normal.woff2); font-weight: 300 900; font-display: swap }
+:root { --void: #07050c; --star: #f3f0f8; --dust: #b3abc6; --accent: #a477ff; --on: #150a2c; --line: #ffffff1c; --face: #ffffff0d; --pad: clamp(18px, 5vw, 72px); color-scheme: dark }
+* { box-sizing: border-box; margin: 0; min-width: 0 }
+html { scroll-behavior: smooth; scroll-padding-top: 76px }
+body { background: var(--void); color: var(--star); font: 17px/1.6 Figtree, system-ui, sans-serif; overflow-x: clip }
+h1, h2, h3 { font-family: Jost, Futura, sans-serif; font-weight: 300; line-height: 1.04; letter-spacing: -.015em; text-wrap: balance }
+h2 { font-size: clamp(38px, 6vw, 84px) } h3 { font-size: 25px; font-weight: 400; letter-spacing: 0 }
+p { max-width: 58ch; text-wrap: pretty } a { color: inherit }
+button, input { font: inherit; color: inherit } button { cursor: pointer; border: 0; background: none }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px }
+section { position: relative; padding: clamp(84px, 13vh, 160px) var(--pad); background: var(--void) }
+.lead { color: var(--dust); margin-top: 20px; font-size: 19px }
+.pill { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 24px; background: var(--accent); color: var(--on); font-weight: 650; text-decoration: none; transition: filter .15s } .pill:hover { filter: brightness(1.14) }
+.quiet { background: var(--face); color: var(--star) } .quiet:hover { background: #ffffff1c; filter: none }
+[hidden] { display: none !important }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } *, *::before, *::after { animation: none !important; transition: none !important } }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<style>
+#sky { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; background: url(bild/loch.jpg) center 42% / cover }
+header { position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center; gap: 34px; height: 64px; padding: 0 var(--pad); transition: background .3s }
+header.on { background: #07050ce8 }
+.name { font: 400 22px/1 Jost; letter-spacing: .32em; text-decoration: none }
+nav { display: flex; gap: 26px } nav a { color: var(--dust); text-decoration: none; font-size: 15px; padding: 12px 0 } nav a:hover { color: var(--star) }
+#lang { margin-left: auto; display: flex } #lang button { min-width: 36px; height: 44px; font-size: 15px; color: var(--dust) } #lang button:hover { color: var(--star) } #lang [aria-pressed=true] { color: var(--star); font-weight: 700; text-decoration: underline 2px var(--accent); text-underline-offset: 7px }
+#colors { display: flex; gap: 2px } #colors button { width: 28px; height: 44px; display: grid; place-items: center }
+#colors i { width: 14px; height: 14px; border-radius: 50%; background: var(--c); transition: transform .15s } #colors button:hover i { transform: scale(1.3) } #colors [aria-pressed=true] i { box-shadow: 0 0 0 3px var(--void), 0 0 0 5px var(--c) }
+#start { background: none; height: 172vh; padding: 0 }
+#view { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden }
+.core { position: absolute; left: 50%; top: 42vh; transform: translate(-50%, -50%); width: calc(var(--hr, 170px) * 1.9); height: calc(var(--hr, 170px) * 1.9); border-radius: 50%; display: grid; place-content: center; padding-bottom: calc(var(--hr, 170px) * .62); text-align: center; text-decoration: none; text-shadow: 0 1px 10px #000, 0 2px 24px #000, 0 0 60px #000 }
+.core b { font: 200 clamp(32px, calc(var(--hr, 170px) * .36), 84px)/1 Jost; letter-spacing: -.02em; transition: font-weight .25s } .core:hover b { font-weight: 400 } .core small { font-size: 15px; margin-top: 8px; color: #ece7f6 }
+#claim { position: absolute; inset: auto var(--pad) clamp(28px, 6vh, 64px); display: flex; justify-content: space-between; align-items: end; gap: 30px 60px; flex-wrap: wrap }
+#claim h1 { font-size: clamp(36px, 5.4vw, 78px); text-shadow: 0 2px 40px #000 } #claim p { max-width: 42ch; text-shadow: 0 1px 14px #000, 0 0 30px #000 }
+@media (max-width: 900px) { nav { display: none } #claim { display: block; text-align: center } #claim p { margin: 14px auto 0; font-size: 16px } header { gap: 12px } }
+@media (max-width: 480px) { #lang button { min-width: 30px } #colors button { width: 19px } #colors i { width: 12px; height: 12px } header { gap: 6px } .name { font-size: 18px; letter-spacing: .22em } }
+</style>
+<header id="top">
+  <a class="name" href="#start" aria-label="Void, nach oben">VOID</a>
+  <nav aria-label="Bereiche"><a href="#garderobe">Garderobe</a><a href="#effekte">Effekte</a><a href="#karriere">Karriere</a><a href="#autominer">Autominer</a><a href="#menue">Menü</a><a href="#installieren">Installieren</a></nav>
+  <div id="lang" role="group" aria-label="Sprache"><button type="button" data-l="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
+  <div id="colors" role="group" aria-label="Farbe der Seite"></div>
+</header>
+<main>
+<section id="start">
+  <div id="view">
+    <a class="core" href="#installieren" data-setup><b>Download</b><small class="ver">Für Windows</small></a>
+    <div id="claim">
+      <h1>Dein Minecraft.<br>Mit 3.500 Effekten.</h1>
+      <p>Void ist ein Launcher mit eigenem Menü im Spiel. Du ziehst dich an, nimmst ein Tier mit, suchst dir Flügel und Kill-Animationen aus und startest mit einem Klick.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#garderobe { padding-inline: 0; background: linear-gradient(var(--void), #110a20 30%, #110a20 75%, var(--void)) } #garderobe > .in { padding-inline: var(--pad) }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 40px 0 6px } .chips button { min-height: 44px; padding: 0 18px; border-radius: 22px; color: var(--dust) } .chips button:hover { color: var(--star) } .chips [aria-selected=true] { background: var(--accent); color: var(--on); font-weight: 650 }
+#gsay { color: var(--dust); min-height: 1.6em }
+#rack { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(170px, 30vw), 1fr)); gap: 10px 4px; margin-top: 22px; padding-inline: calc(var(--pad) * .5) }
+.item { margin: 0; text-align: center; font-size: 14px; color: var(--dust); overflow-wrap: anywhere } .item i { display: block; aspect-ratio: 8/7; background-size: 800% 600%; transition: transform .2s cubic-bezier(.3, 1.6, .5, 1) } .item:hover { color: var(--star) } .item:hover i { transform: translateY(-8px) scale(1.08) }
+</style>
+<section id="garderobe">
+  <div class="in">
+    <div class="head"><h2>Zieh dich an</h2><p>Hüte, Masken, Jetpacks, Schuhe und ganze Kostüme im Pixel-Stil. Dazu läuft ein Tier neben dir her. Es sitzt, schläft und freut sich, wenn du dich daneben duckst.</p></div>
+    <div id="slots" class="chips" role="tablist" aria-label="Art der Kleidung"></div>
+    <p id="gsay" role="status"></p>
+  </div>
+  <div id="rack"></div>
+</section>
+
+<style>
+#effekte { padding-inline: 0 } #garderobe::before { content: ""; position: absolute; inset: auto 0 100%; height: 40vh; background: linear-gradient(#07050c00, var(--void)); pointer-events: none } #effekte > .in { padding-inline: var(--pad) }
+.head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 24px 60px }
+#kinds { display: flex; flex-wrap: wrap; gap: 6px; margin: 40px 0 18px } #kinds button { min-height: 44px; padding: 0 18px; border-radius: 22px; color: var(--dust) } #kinds button:hover { color: var(--star) } #kinds [aria-selected=true] { background: var(--accent); color: var(--on); font-weight: 650 }
+.tools { display: flex; gap: 10px; flex-wrap: wrap } #find { flex: 1; max-width: 360px; min-height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid var(--line); background: var(--face) } #find::placeholder { color: var(--dust) }
+#count { color: var(--dust); align-self: center; font-size: 15px }
+#wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 45vw), 1fr)); gap: 3px; margin-top: 26px }
+.fx { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #120c1f; margin: 0 } .fx i { position: absolute; inset: 0; background-size: 500% 5000%; transition: transform .35s cubic-bezier(.2, .8, .2, 1) } .fx:hover i { transform: scale(1.12) }
+.fx figcaption { position: absolute; inset: auto 0 0; padding: 22px 12px 8px; font-size: 14px; background: linear-gradient(#0000, #000b); text-shadow: 0 1px 3px #000 }
+.fx.hit { z-index: 1; box-shadow: 0 0 0 3px var(--accent), 0 0 50px var(--accent) }
+#more { display: block; margin: 28px auto 0 }
+</style>
+<section id="effekte">
+  <div class="in">
+    <div class="head"><h2>Such dir was aus</h2><p>Sieben Arten, je 500 Stück. Das sind dieselben Bilder, die du auch im Menü siehst.</p></div>
+    <div id="kinds" role="tablist" aria-label="Art der Effekte"></div>
+    <div class="tools"><input id="find" type="search" placeholder="Zum Beispiel Lava oder Drache" aria-label="Effekte durchsuchen"><button id="dice" class="pill quiet">Zufall</button><span id="count" role="status"></span></div>
+  </div>
+  <div id="wall"></div>
+  <button id="more" class="pill quiet">Mehr zeigen</button>
+</section>
+
+<style>
+#karriere { background: linear-gradient(#07050c, #120a22 45%, #07050c) }
+.rank { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 30px 80px; align-items: center; margin-top: 50px }
+#sign { width: min(100%, 440px); justify-self: center; filter: drop-shadow(0 0 60px color-mix(in srgb, var(--rc, #b9b2c9) 45%, transparent)) }
+#rname { font-size: clamp(44px, 6.4vw, 92px) } #rlevel { color: var(--dust); font-size: 19px; margin-top: 12px }
+input[type=range] { appearance: none; width: 100%; height: 44px; background: none; margin: 22px 0 8px; cursor: grab }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--rc, #fff) var(--p, 0%), #ffffff24 0) } input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--rc, #fff) var(--p, 0%), #ffffff24 0) }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 26px; height: 26px; margin-top: -10px; border-radius: 50%; background: #fff; box-shadow: 0 0 24px var(--rc) } input[type=range]::-moz-range-thumb { width: 26px; height: 26px; border: 0; border-radius: 50%; background: #fff }
+#ranks { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px } #ranks button { padding: 4px 0; opacity: .32; transition: opacity .2s } #ranks button.got, #ranks button:hover { opacity: 1 } #ranks img { width: 100%; max-width: 58px; display: block; margin: auto }
+.feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 26px 48px; margin-top: 80px } .feats p { color: var(--dust); margin-top: 8px }
+@media (max-width: 800px) { .rank { grid-template-columns: minmax(0, 1fr) } #sign { width: 230px } }
+</style>
+<section id="karriere">
+  <div class="head"><h2>Vom Staubkorn zum Schwarzen Loch</h2><p>Kills, Treffer und Spielzeit geben XP. 100 Level, 10 Ränge. Zieh am Regler und schau, wohin die Reise geht.</p></div>
+  <div class="rank">
+    <img id="sign" src="rang/0.svg" alt="" width="440" height="440">
+    <div>
+      <h3 id="rname">Staubkorn</h3><p id="rlevel" role="status">Level 1</p>
+      <input id="level" type="range" min="1" max="100" value="1" aria-label="Level">
+      <div id="ranks"></div>
+    </div>
+  </div>
+  <div class="feats">
+    <div><h3>Jeden Tag neu</h3><p>Drei Aufgaben am Tag. Eine davon schaffst du immer ohne Kampf, zum Beispiel 3.000 Meter laufen.</p></div>
+    <div><h3>28 Erfolge</h3><p>„Auf der letzten Rille“ gibt es, wenn du mit höchstens zwei Herzen gewinnst.</p></div>
+    <div><h3>Nur für dich</h3><p>Level und Zahlen liegen nur auf deinem PC. Es gibt keine Rangliste und kein Konto.</p></div>
+  </div>
+</section>
+
+<style>
+.dig { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 40px 60px; align-items: center } #pit { width: 100%; aspect-ratio: 4/3; touch-action: manipulation; cursor: crosshair; display: block }
+kbd { display: inline-grid; place-items: center; min-width: 32px; height: 32px; padding: 0 9px; border-radius: 8px; background: var(--face); border: 1px solid var(--line); font: 600 15px Figtree } .dig ol { margin: 26px 0 0; padding: 0 0 0 22px } .dig li { padding: 5px 0 5px 6px } .note { color: var(--dust); font-size: 15px; margin-top: 24px }
+#say { min-height: 1.6em; margin-top: 4px; text-align: center; max-width: none; color: var(--dust) }
+@media (max-width: 860px) { .dig { grid-template-columns: minmax(0, 1fr) } }
+</style>
+<section id="autominer">
+  <div class="dig">
+    <div>
+      <h2>Zwei Ecken, fertig</h2>
+      <p class="lead">Der Autominer baut alles zwischen zwei Blöcken ab. Er läuft selbst, nimmt das beste Werkzeug und lässt Blöcke neben Lava stehen.</p>
+      <ol><li>Schau auf die erste Ecke, drück <kbd>G</kbd></li><li>Schau auf die zweite Ecke, drück <kbd>G</kbd></li><li>Drück <kbd>K</kbd> und lehn dich zurück</li></ol>
+      <p class="note">Viele Server verbieten so etwas. Darum geht er zuerst nur in deinen eigenen Welten.</p>
+    </div>
+    <div><canvas id="pit" role="img" aria-label="Eine kleine Blockwelt, in der der Autominer einen Bereich abbaut. Zwei Blöcke anklicken setzt die Ecken."></canvas><p id="say" role="status">Klick zwei Blöcke an</p></div>
+  </div>
+</section>
+
+<style>
+#menue { background: #0c0817 }
+.keys { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 50px 70px; align-items: center; margin-bottom: 90px }
+#pad { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; max-width: 420px; margin: auto; width: 100%; user-select: none; touch-action: manipulation } #pad button { min-height: 76px; border-radius: 14px; background: #ffffff12; font: 500 24px Jost; transition: background .06s, box-shadow .06s; grid-column: span 2 } #pad .m { grid-column: span 3; font-size: 18px } #pad .s { grid-column: 1 / -1; min-height: 46px } #pad .down { background: var(--accent); color: var(--on); box-shadow: 0 0 44px var(--accent) } #pad small { display: block; font: 500 14px Figtree; opacity: .75 }
+#pad .gap { grid-column: span 2 }
+.list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 34px 50px; margin: 0; padding: 0; list-style: none } .list li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 16px } .list i { width: 26px; height: 26px; margin-top: 3px; background: var(--accent); mask: var(--i) center / contain no-repeat; -webkit-mask: var(--i) center / contain no-repeat } .list p { color: var(--dust); font-size: 16px; margin-top: 5px } .list h3 { font-size: 21px }
+@media (max-width: 860px) { .keys { grid-template-columns: minmax(0, 1fr) } }
+</style>
+<section id="menue">
+  <div class="keys">
+    <div><h2>Drück W A S D</h2><p class="lead">So sieht deine Tasten-Anzeige im Spiel aus. Klick auch mal schnell mit der Maus, dann siehst du deine CPS. Dazu gibt es Anzeigen für Combo, Reichweite, Ping, Rüstung, Tränke und mehr. Alles lässt sich verschieben und färben.</p></div>
+    <div id="pad"><span class="gap"></span><button data-k="KeyW">W</button><span class="gap"></span><button data-k="KeyA">A</button><button data-k="KeyS">S</button><button data-k="KeyD">D</button><button class="m" data-m="0">Links<small>0 CPS</small></button><button class="m" data-m="2">Rechts<small>0 CPS</small></button><button class="s" data-k="Space" aria-label="Leertaste"></button></div>
+  </div>
+  <ul class="list" id="list"></ul>
+</section>
+
+<style>
+#installieren ol { list-style: none; padding: 0; margin: 60px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 40px 60px } #installieren li { display: grid; gap: 10px; align-content: start } #installieren li b { font: 200 84px/1 Jost; color: var(--accent) } #installieren li p { color: var(--dust) }
+#need { color: var(--dust); margin-top: 50px; font-size: 16px }
+#fragen { padding-top: 0 } details { border-top: 1px solid var(--line); max-width: 980px } details:last-of-type { border-bottom: 1px solid var(--line) } summary { font: 400 23px/1.3 Jost; padding: 22px 44px 22px 0; cursor: pointer; list-style: none; position: relative } summary::-webkit-details-marker { display: none } summary::after { content: "+"; position: absolute; right: 6px; top: 16px; font: 200 34px/1 Jost; color: var(--accent) } [open] summary::after { content: "–" } details p { color: var(--dust); padding: 0 0 26px } #fragen h2 { margin-bottom: 44px } code { font: 14px ui-monospace, monospace; overflow-wrap: anywhere; color: var(--star) }
+</style>
+<section id="installieren">
+  <h2>In drei Schritten drin</h2>
+  <ol>
+    <li><b>1</b><h3>Herunterladen</h3><p>Lade das Setup. <span class="ver2"></span></p><p><a class="pill" href="#installieren" data-setup>Void herunterladen</a></p></li>
+    <li><b>2</b><h3>Installieren</h3><p>Öffne die Datei. Zeigt Windows eine Warnung? Das liegt daran, dass Void neu ist und keine gekaufte Signatur hat. Mit „Weitere Informationen“ und „Trotzdem ausführen“ geht es weiter.</p></li>
+    <li><b>3</b><h3>Spielen</h3><p>Melde dich mit Microsoft an und klick auf „Spielen“. Im Spiel öffnet die rechte Umschalttaste das Void-Menü.</p></li>
+  </ol>
+  <p id="need">Du brauchst Windows, Internet und ein Konto mit Minecraft: Java Edition. Das Void-Menü läuft in 1.20 bis 1.21.11 und ab 26.1. Neue Versionen meldet der Launcher selbst, dann reicht ein Klick auf „Update“.</p>
+</section>
+<section id="fragen">
+  <h2>Gut zu wissen</h2>
+  <details><summary>Ist Void offiziell?</summary><p>Nein. Void ist ein Fan-Projekt. Mojang und Microsoft haben nichts damit zu tun und haben es nicht geprüft.</p></details>
+  <details><summary>Sehen andere meine Effekte?</summary><p>Ja, wenn sie auch Void haben und „Effekte teilen“ an ist. Dafür läuft deine Auswahl über den öffentlichen Dienst ntfy.sh. Du kannst das im Menü unter „Effekte“ ausschalten.</p></details>
+  <details><summary>Werde ich dafür gebannt?</summary><p>Jeder Server hat eigene Regeln. Effekte sind nur Bilder auf deinem Bildschirm. Der Autominer spielt aber für dich, und das ist auf vielen Servern verboten. Lies vorher die Regeln.</p></details>
+  <details><summary>Wie prüfe ich, ob die Datei echt ist?</summary><p>Vergleiche die SHA-256-Prüfsumme. In der PowerShell zeigt sie dir <code>Get-FileHash Void-Setup.exe</code>.<br><code id="sha"></code></p></details>
+  <details><summary>Wie werde ich Void wieder los?</summary><p>In den Windows-Einstellungen unter „Installierte Apps“. Deine Welten liegen in einem eigenen Ordner, den du im Launcher unter „Einstellungen“ findest.</p></details>
+</section>
+
+<style>
+#ende { background: none; height: 100vh; height: 100svh; padding: 0; position: relative } #ende::before { content: ""; position: absolute; inset: 0 0 auto; height: 30vh; background: linear-gradient(var(--void), #07050c00) }
+footer { position: absolute; inset: auto var(--pad) 24px; color: var(--dust); font-size: 13px; line-height: 1.5; text-shadow: 0 1px 8px #000, 0 0 20px #000 } footer p { max-width: 110ch }
+#ende .core { padding-bottom: 0 }
+</style>
+<section id="ende">
+  <a class="core" href="#installieren" data-setup><b>Los geht’s</b><small class="ver">Für Windows</small></a>
+  <footer><p>Void ist kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden. Symbole von game-icons.net (Lorc, Delapouite u. a., CC BY 3.0) und Phosphor (MIT). Schriften Jost und Figtree (SIL Open Font License).</p></footer>
+</section>
+</main>
+<script src="loch.js"></script>
+<script src="sprache.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
