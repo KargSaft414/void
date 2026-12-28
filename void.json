@@ -1,24 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "18.2.0",
+  "version": "19.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "57442e1d1083dc62e4b4127419d526c58123c0131e3b73f7218379c9a09ec0d2",
-  "size": 115777478,
+  "sha256": "f7c897a709a2eaa699136661448fd7b113ddd8269e82db34605f6f7e67b0702a",
+  "size": 116200741,
   "news": [
-    "Neuer Planet Visuals: alles zum Aussehen an einem Ort",
-    "Anzeigen aus Glas: die Welt dahinter ist weich und an den Rändern gebogen, 5 fertige Arten",
-    "Hüte in 3D: Lichtkegel, Ufo, Regenwolke, Feuerkrone und mehr, Freunde mit Void sehen sie auch",
-    "Block-Rahmen: 8 leuchtende Rahmen um den Block, den du anschaust",
-    "Items liegen flach am Boden und drehen sich beim Fallen",
-    "Bild in die Breite ziehen, keine Flammen vor dem Bild, Uhrzeit am Himmel selbst wählen",
-    "Neue Anzeigen: Tempo und Inventar"
+    "Visual Effect Update: neues Menü mit Kacheln, Suche, Figur daneben und 16 Themen",
+    "Neue Visuals: Kegelhut, Nimbus, Lichtbänder, Spur, Sprung-Kreis, Ziel-Marker, Echo, Teilchen, Treffer-Welle",
+    "Neue Himmel mit Planeten, Ringen und Sternschnuppen, dazu bewegte Himmel, Pfützen und Nebel",
+    "Leuchtkreis, Sechsecke mit Flammen, schwebende Kristalle und die Energie-Hand",
+    "Hände durchsichtig machen, aus Glas, mit Rand. Fliegen kannst du an- und ausschalten",
+    "Neun Schlag-Animationen, Uhrzeit, Tönung, Rüstung verstecken und mehr",
+    "Rechtsklick auf eine Karte öffnet ihre Regler, jede Karte kann eine eigene Taste haben",
+    "Acht fertige Looks mit einem Klick. Die alte Zauber-Seite ist weg"
   ],
-  "sign": "6ssaXOBIHvkg/cT6X5tG3Og2/knJLQI7p7SzI5oY2n5N/DcM7aeyAUMUMxc6Ls+Q/M/S/ey3z9vjJx5nOgCgDA==",
+  "sign": "/PviFgq0Hvw6tW/zHsi/lyQ7I0YCJUSqs7gWBzByimxJ5ikjYWXO23fMnXnUmoxjVxPKfBhL0NV7vGeX3f2iDQ==",
   "parts": [
-    "Void-18.2.0-teil1.bin",
-    "Void-18.2.0-teil2.bin",
-    "Void-18.2.0-teil3.bin",
-    "Void-18.2.0-teil4.bin",
-    "Void-18.2.0-teil5.bin"
+    "Void-19.0.0-teil1.bin",
+    "Void-19.0.0-teil2.bin",
+    "Void-19.0.0-teil3.bin",
+    "Void-19.0.0-teil4.bin",
+    "Void-19.0.0-teil5.bin"
   ]
 }
