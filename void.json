@@ -1,25 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "19.1.0",
+  "version": "19.2.0",
   "file": "Void-Setup.exe",
-  "sha256": "2190f97400ce916184a8ea82d1953f0e23968d0ba6adb3811421a67496d52521",
-  "size": 116273083,
+  "sha256": "d8131941129317000a3aa6394148888e112857bc6c43d8643876978b32da96bd",
+  "size": 116283582,
   "news": [
-    "Glas-Hände, durchsichtige Hände, Hand-Shader und Hand-Umriss gehen jetzt wirklich",
-    "Ein Knopf macht deine Hände wieder normal. Kein doppeltes Schwert mehr",
-    "Item-Position: jedes Item einzeln verschieben, drehen und größer oder kleiner machen, für beide Hände",
-    "Die Figur im Menü zeigt jetzt Hüte, Ringe, Spuren, Teilchen und den Leuchtkörper",
-    "Menü übersichtlicher: Bereiche, Zahnrad auf jeder Karte, Bilder in den Einstellungen",
-    "Keine weißen Linien mehr in Blättern bei Gitter, Leuchtkanten und Leuchtkreis",
-    "Leuchtkörper ohne Augen, wenn du willst mit",
-    "Im Menü steht wieder dein Kopf und die richtige Version"
+    "Items einstellen: für alle Blöcke, alles Essen, alle Waffen, alle Werkzeuge oder jedes Item einzeln",
+    "Jedes Item kann eigenes Aussehen haben: Glas, durchsichtig, Leuchtrand, Sterne, Energie, Umriss und eigene Farbe",
+    "Du siehst jedes Item beim Einstellen gleich in deiner Hand, auch wenn du es nicht hast",
+    "Das Menü geht direkt mit den großen Kacheln auf. Esc macht es ganz zu",
+    "Neu: Spiel strecken. Das ganze Spiel in 4:3, 5:4, 3:2, 16:10, 21:9 oder deiner eigenen Breite",
+    "Beim Einstellen der Hände ist die Welt nicht mehr dunkel"
   ],
-  "sign": "kPhg7bpTwphrzk2Pux8SwgAfB7iXZUkkYrDpbFPic4N0IpZuvMIEhI+RhxLDm8aFq9ThApkzXcz+k1g5PXTGAw==",
+  "sign": "8nwoYyRRAGrRUFJ9XCXtAdj7buUh/JOm/n9lGn3ox0pX6gDrsfxmOEPQsQb0wsUsZt+rJdok4PBdRwdSp0+EDA==",
   "parts": [
-    "Void-19.1.0-teil1.bin",
-    "Void-19.1.0-teil2.bin",
-    "Void-19.1.0-teil3.bin",
-    "Void-19.1.0-teil4.bin",
-    "Void-19.1.0-teil5.bin"
+    "Void-19.2.0-teil1.bin",
+    "Void-19.2.0-teil2.bin",
+    "Void-19.2.0-teil3.bin",
+    "Void-19.2.0-teil4.bin",
+    "Void-19.2.0-teil5.bin"
   ]
 }
