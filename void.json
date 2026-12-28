@@ -1,23 +1,22 @@
 {
   "name": "void-launcher",
-  "version": "21.0.0",
+  "version": "21.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "28cd9f91f46f08629baa13ba8c45857f23add18298c63f1228eb90e899fab408",
-  "size": 116681549,
+  "sha256": "3ad3de8e0a9d7888aa4d9c355a469fcb394829b13c16143884046dfb602ad5e2",
+  "size": 116794575,
   "news": [
-    "Neu: 25 seltene 3D-Hüte – Drachenkopf, Krake, Ufo, Vulkan, Eiskrone, Galaxie-Zylinder und mehr",
-    "Neu: 18 neue Posen – Superheld, Dab, Luftgitarre, Salto, Boxer und mehr",
-    "Neu: Um dich kreisen jetzt auch Schwerter, Geister, Herzen, Planeten und Zauberbücher",
-    "Neu: 11 fertige Looks – Eiskönig, Drachenreiter, Fürst der Leere und mehr",
-    "Neu: Hüte, Posen und Looks haben Bilder zum Anklicken",
-    "Neu: Jeder neue Hut lässt sich umfärben"
+    "Neu: Lo-Fi-Filter mit 16 Looks fürs ganze Bild – Lo-Fi, Videokassette, Kino, PvP-Montage, Anime und mehr",
+    "Neu: Speichern – sichere alles unter einem Namen und lade es mit einem Klick",
+    "Neu: Schick deinen Look als Code an Freunde",
+    "Neu: Niedriges Feuer – du siehst noch alles, wenn du brennst",
+    "Neu: Speichern, Looks und Hände direkt auf der Startseite vom Menü"
   ],
-  "sign": "xnN8vcQBCEkekd8ZpH+kLKbcYSbpevje5ScAOfvjYBoNbhvyTmmmQNNavX7at96vOOblfg+DG6t2YnQJ+3b3CA==",
+  "sign": "3fhfOtSN8Z/YV0TKhQqHE9mIy8n66wiKD73VlwxkVCT1Ca3MEqtAjJUr6A6UF0pt4LsSU5M/d7ZaePkHjZC0CA==",
   "parts": [
-    "Void-21.0.0-teil1.bin",
-    "Void-21.0.0-teil2.bin",
-    "Void-21.0.0-teil3.bin",
-    "Void-21.0.0-teil4.bin",
-    "Void-21.0.0-teil5.bin"
+    "Void-21.1.0-teil1.bin",
+    "Void-21.1.0-teil2.bin",
+    "Void-21.1.0-teil3.bin",
+    "Void-21.1.0-teil4.bin",
+    "Void-21.1.0-teil5.bin"
   ]
 }
