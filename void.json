@@ -1,25 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "20.0.0",
+  "version": "20.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "f90d74667baaa376afa1a910cae7f87e15164192f07c310a06e63dc4f6bc6333",
-  "size": 116329420,
+  "sha256": "b03fa0bcf394176b2a8ca8151bcf51c7f78cbd3acda763ac0e09bec3178b070e",
+  "size": 116340202,
   "news": [
-    "36 neue Karten bei Visuals: Regenbogen, Meteore, Gewitter, Wind, Laub, Blumenweg, Nachbilder, Kopf-Feuer und mehr",
-    "Außenlinie um deine ganze Figur in 9 Stilen und 8 neue Leuchtkörper",
-    "Haltung: 17 Posen und Bewegungen, dazu alles selbst einstellbar",
-    "Kopf oder ganzen Körper ausblenden, und deine Items kreisen um dich",
-    "Items einstellen: Ein Block ändert gleich alle Blöcke, genauso bei Essen, Waffen und Werkzeugen",
-    "Knopf zum Verschieben der Widgets gleich auf der Startseite",
-    "Beim Strecken rücken die Widgets von selbst mit, und deine Hände bleiben richtig",
-    "Das Menü geht immer in der Mitte auf"
+    "Repariert: „Für alle Waffen“ gilt jetzt sofort für wirklich alle Waffen, auch bei Blöcken, Essen und Werkzeugen",
+    "Neu: Video-Look – alles wie im Video mit einem Klick",
+    "Neu: Flammenhut mit Hörnern und Band",
+    "Neu: Große Münzen schweben um dich, mit 6 Zeichen und eigener Farbe",
+    "Schöner: Das Feuer ist dichter, heller und weht hinter dir her",
+    "Schöner: Die Haltung aus dem Video läuft wie im Original ab",
+    "Repariert: Der Ladebildschirm bleibt mit Stretch heil"
   ],
-  "sign": "TriNfoJMBhcH6xaF3m6GH4qndMahIKzZgxx5WU6qtQzQdf4TBkc1GeCJWmUrEV+QKZseBsRYeF9wSKpFwCUIBA==",
+  "sign": "H3o12goJbPZYkCLlEBhJVmiAE7Z3MFgosK4EJj+GqFSniier+E8wUoCBF/b+1HZWM7e/lCXBMfM2VFyVhusoCg==",
   "parts": [
-    "Void-20.0.0-teil1.bin",
-    "Void-20.0.0-teil2.bin",
-    "Void-20.0.0-teil3.bin",
-    "Void-20.0.0-teil4.bin",
-    "Void-20.0.0-teil5.bin"
+    "Void-20.1.0-teil1.bin",
+    "Void-20.1.0-teil2.bin",
+    "Void-20.1.0-teil3.bin",
+    "Void-20.1.0-teil4.bin",
+    "Void-20.1.0-teil5.bin"
   ]
 }
