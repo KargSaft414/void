@@ -1,24 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "20.1.0",
+  "version": "21.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "b03fa0bcf394176b2a8ca8151bcf51c7f78cbd3acda763ac0e09bec3178b070e",
-  "size": 116340202,
+  "sha256": "28cd9f91f46f08629baa13ba8c45857f23add18298c63f1228eb90e899fab408",
+  "size": 116681549,
   "news": [
-    "Repariert: „Für alle Waffen“ gilt jetzt sofort für wirklich alle Waffen, auch bei Blöcken, Essen und Werkzeugen",
-    "Neu: Video-Look – alles wie im Video mit einem Klick",
-    "Neu: Flammenhut mit Hörnern und Band",
-    "Neu: Große Münzen schweben um dich, mit 6 Zeichen und eigener Farbe",
-    "Schöner: Das Feuer ist dichter, heller und weht hinter dir her",
-    "Schöner: Die Haltung aus dem Video läuft wie im Original ab",
-    "Repariert: Der Ladebildschirm bleibt mit Stretch heil"
+    "Neu: 25 seltene 3D-Hüte – Drachenkopf, Krake, Ufo, Vulkan, Eiskrone, Galaxie-Zylinder und mehr",
+    "Neu: 18 neue Posen – Superheld, Dab, Luftgitarre, Salto, Boxer und mehr",
+    "Neu: Um dich kreisen jetzt auch Schwerter, Geister, Herzen, Planeten und Zauberbücher",
+    "Neu: 11 fertige Looks – Eiskönig, Drachenreiter, Fürst der Leere und mehr",
+    "Neu: Hüte, Posen und Looks haben Bilder zum Anklicken",
+    "Neu: Jeder neue Hut lässt sich umfärben"
   ],
-  "sign": "H3o12goJbPZYkCLlEBhJVmiAE7Z3MFgosK4EJj+GqFSniier+E8wUoCBF/b+1HZWM7e/lCXBMfM2VFyVhusoCg==",
+  "sign": "xnN8vcQBCEkekd8ZpH+kLKbcYSbpevje5ScAOfvjYBoNbhvyTmmmQNNavX7at96vOOblfg+DG6t2YnQJ+3b3CA==",
   "parts": [
-    "Void-20.1.0-teil1.bin",
-    "Void-20.1.0-teil2.bin",
-    "Void-20.1.0-teil3.bin",
-    "Void-20.1.0-teil4.bin",
-    "Void-20.1.0-teil5.bin"
+    "Void-21.0.0-teil1.bin",
+    "Void-21.0.0-teil2.bin",
+    "Void-21.0.0-teil3.bin",
+    "Void-21.0.0-teil4.bin",
+    "Void-21.0.0-teil5.bin"
   ]
 }
