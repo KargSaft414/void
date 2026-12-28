@@ -1,22 +1,23 @@
 {
   "name": "void-launcher",
-  "version": "21.1.0",
+  "version": "22.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "3ad3de8e0a9d7888aa4d9c355a469fcb394829b13c16143884046dfb602ad5e2",
-  "size": 116794575,
+  "sha256": "127813a0d5b2e40f40d41f05557cda2d36236a41392edad96d3374f373774e61",
+  "size": 116869356,
   "news": [
-    "Neu: Lo-Fi-Filter mit 16 Looks fürs ganze Bild – Lo-Fi, Videokassette, Kino, PvP-Montage, Anime und mehr",
-    "Neu: Speichern – sichere alles unter einem Namen und lade es mit einem Klick",
-    "Neu: Schick deinen Look als Code an Freunde",
-    "Neu: Niedriges Feuer – du siehst noch alles, wenn du brennst",
-    "Neu: Speichern, Looks und Hände direkt auf der Startseite vom Menü"
+    "Neu: Styles – 40 Sektionen für Items, Blöcke und Herzen, über 1800 Styles, sofort sichtbar",
+    "Neu: Einfaches Glas-Menü mit fester Leiste links, Symbolen und kurzen Erklärungen",
+    "Neu: Ein Style für alle Items oder alle Blöcke mit einem Klick",
+    "Neu: 8 eigene Totems, 12 eigene Perlen und 10 Herz-Formen",
+    "Weg: Die vier Ecken am Anfang",
+    "Anders: Der Look mit Flammenhut und Münzen heißt jetzt Blaue Flamme"
   ],
-  "sign": "3fhfOtSN8Z/YV0TKhQqHE9mIy8n66wiKD73VlwxkVCT1Ca3MEqtAjJUr6A6UF0pt4LsSU5M/d7ZaePkHjZC0CA==",
+  "sign": "cUwA8C/kthV5KngE1AaSrd5fNCnNFNKQ0z48xlrTo/12Uy37O2abF1L35fY9g9UKKmA556spHhZhPYRtFONJDA==",
   "parts": [
-    "Void-21.1.0-teil1.bin",
-    "Void-21.1.0-teil2.bin",
-    "Void-21.1.0-teil3.bin",
-    "Void-21.1.0-teil4.bin",
-    "Void-21.1.0-teil5.bin"
+    "Void-22.0.0-teil1.bin",
+    "Void-22.0.0-teil2.bin",
+    "Void-22.0.0-teil3.bin",
+    "Void-22.0.0-teil4.bin",
+    "Void-22.0.0-teil5.bin"
   ]
 }
