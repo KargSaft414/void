@@ -1,25 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "19.0.0",
+  "version": "19.1.0",
   "file": "Void-Setup.exe",
-  "sha256": "f7c897a709a2eaa699136661448fd7b113ddd8269e82db34605f6f7e67b0702a",
-  "size": 116200741,
+  "sha256": "2190f97400ce916184a8ea82d1953f0e23968d0ba6adb3811421a67496d52521",
+  "size": 116273083,
   "news": [
-    "Visual Effect Update: neues Menü mit Kacheln, Suche, Figur daneben und 16 Themen",
-    "Neue Visuals: Kegelhut, Nimbus, Lichtbänder, Spur, Sprung-Kreis, Ziel-Marker, Echo, Teilchen, Treffer-Welle",
-    "Neue Himmel mit Planeten, Ringen und Sternschnuppen, dazu bewegte Himmel, Pfützen und Nebel",
-    "Leuchtkreis, Sechsecke mit Flammen, schwebende Kristalle und die Energie-Hand",
-    "Hände durchsichtig machen, aus Glas, mit Rand. Fliegen kannst du an- und ausschalten",
-    "Neun Schlag-Animationen, Uhrzeit, Tönung, Rüstung verstecken und mehr",
-    "Rechtsklick auf eine Karte öffnet ihre Regler, jede Karte kann eine eigene Taste haben",
-    "Acht fertige Looks mit einem Klick. Die alte Zauber-Seite ist weg"
+    "Glas-Hände, durchsichtige Hände, Hand-Shader und Hand-Umriss gehen jetzt wirklich",
+    "Ein Knopf macht deine Hände wieder normal. Kein doppeltes Schwert mehr",
+    "Item-Position: jedes Item einzeln verschieben, drehen und größer oder kleiner machen, für beide Hände",
+    "Die Figur im Menü zeigt jetzt Hüte, Ringe, Spuren, Teilchen und den Leuchtkörper",
+    "Menü übersichtlicher: Bereiche, Zahnrad auf jeder Karte, Bilder in den Einstellungen",
+    "Keine weißen Linien mehr in Blättern bei Gitter, Leuchtkanten und Leuchtkreis",
+    "Leuchtkörper ohne Augen, wenn du willst mit",
+    "Im Menü steht wieder dein Kopf und die richtige Version"
   ],
-  "sign": "/PviFgq0Hvw6tW/zHsi/lyQ7I0YCJUSqs7gWBzByimxJ5ikjYWXO23fMnXnUmoxjVxPKfBhL0NV7vGeX3f2iDQ==",
+  "sign": "kPhg7bpTwphrzk2Pux8SwgAfB7iXZUkkYrDpbFPic4N0IpZuvMIEhI+RhxLDm8aFq9ThApkzXcz+k1g5PXTGAw==",
   "parts": [
-    "Void-19.0.0-teil1.bin",
-    "Void-19.0.0-teil2.bin",
-    "Void-19.0.0-teil3.bin",
-    "Void-19.0.0-teil4.bin",
-    "Void-19.0.0-teil5.bin"
+    "Void-19.1.0-teil1.bin",
+    "Void-19.1.0-teil2.bin",
+    "Void-19.1.0-teil3.bin",
+    "Void-19.1.0-teil4.bin",
+    "Void-19.1.0-teil5.bin"
   ]
 }
