@@ -1,23 +1,25 @@
 {
   "name": "void-launcher",
-  "version": "19.2.0",
+  "version": "20.0.0",
   "file": "Void-Setup.exe",
-  "sha256": "d8131941129317000a3aa6394148888e112857bc6c43d8643876978b32da96bd",
-  "size": 116283582,
+  "sha256": "f90d74667baaa376afa1a910cae7f87e15164192f07c310a06e63dc4f6bc6333",
+  "size": 116329420,
   "news": [
-    "Items einstellen: für alle Blöcke, alles Essen, alle Waffen, alle Werkzeuge oder jedes Item einzeln",
-    "Jedes Item kann eigenes Aussehen haben: Glas, durchsichtig, Leuchtrand, Sterne, Energie, Umriss und eigene Farbe",
-    "Du siehst jedes Item beim Einstellen gleich in deiner Hand, auch wenn du es nicht hast",
-    "Das Menü geht direkt mit den großen Kacheln auf. Esc macht es ganz zu",
-    "Neu: Spiel strecken. Das ganze Spiel in 4:3, 5:4, 3:2, 16:10, 21:9 oder deiner eigenen Breite",
-    "Beim Einstellen der Hände ist die Welt nicht mehr dunkel"
+    "36 neue Karten bei Visuals: Regenbogen, Meteore, Gewitter, Wind, Laub, Blumenweg, Nachbilder, Kopf-Feuer und mehr",
+    "Außenlinie um deine ganze Figur in 9 Stilen und 8 neue Leuchtkörper",
+    "Haltung: 17 Posen und Bewegungen, dazu alles selbst einstellbar",
+    "Kopf oder ganzen Körper ausblenden, und deine Items kreisen um dich",
+    "Items einstellen: Ein Block ändert gleich alle Blöcke, genauso bei Essen, Waffen und Werkzeugen",
+    "Knopf zum Verschieben der Widgets gleich auf der Startseite",
+    "Beim Strecken rücken die Widgets von selbst mit, und deine Hände bleiben richtig",
+    "Das Menü geht immer in der Mitte auf"
   ],
-  "sign": "8nwoYyRRAGrRUFJ9XCXtAdj7buUh/JOm/n9lGn3ox0pX6gDrsfxmOEPQsQb0wsUsZt+rJdok4PBdRwdSp0+EDA==",
+  "sign": "TriNfoJMBhcH6xaF3m6GH4qndMahIKzZgxx5WU6qtQzQdf4TBkc1GeCJWmUrEV+QKZseBsRYeF9wSKpFwCUIBA==",
   "parts": [
-    "Void-19.2.0-teil1.bin",
-    "Void-19.2.0-teil2.bin",
-    "Void-19.2.0-teil3.bin",
-    "Void-19.2.0-teil4.bin",
-    "Void-19.2.0-teil5.bin"
+    "Void-20.0.0-teil1.bin",
+    "Void-20.0.0-teil2.bin",
+    "Void-20.0.0-teil3.bin",
+    "Void-20.0.0-teil4.bin",
+    "Void-20.0.0-teil5.bin"
   ]
 }
