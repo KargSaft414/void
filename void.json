@@ -1,21 +1,24 @@
 {
   "name": "void-launcher",
-  "version": "18.1.0",
+  "version": "18.2.0",
   "file": "Void-Setup.exe",
-  "sha256": "5a08c7020eeb5308c22598b76932b8c4e37c3894c09fb12d80b8d809be5ea785",
-  "size": 115490610,
+  "sha256": "57442e1d1083dc62e4b4127419d526c58123c0131e3b73f7218379c9a09ec0d2",
+  "size": 115777478,
   "news": [
-    "Welt-Leuchten: Lava, Fackeln, Portale, Verzauberungen und deine Zauber strahlen jetzt wirklich",
-    "Sonnenstrahlen: Schau Richtung Sonne, das Licht fällt zwischen Bäumen und Häusern durch",
-    "6 fertige Lichter von Sanft bis Volle Kraft, mit Vorher und Nachher",
-    "4 neue bewegte Muster für Rüstung und Waffen: Galaxie, Schuppen, Blitze, Flammen"
+    "Neuer Planet Visuals: alles zum Aussehen an einem Ort",
+    "Anzeigen aus Glas: die Welt dahinter ist weich und an den Rändern gebogen, 5 fertige Arten",
+    "Hüte in 3D: Lichtkegel, Ufo, Regenwolke, Feuerkrone und mehr, Freunde mit Void sehen sie auch",
+    "Block-Rahmen: 8 leuchtende Rahmen um den Block, den du anschaust",
+    "Items liegen flach am Boden und drehen sich beim Fallen",
+    "Bild in die Breite ziehen, keine Flammen vor dem Bild, Uhrzeit am Himmel selbst wählen",
+    "Neue Anzeigen: Tempo und Inventar"
   ],
-  "sign": "N3DHGbnaYQmU60h8C8auJelke0aBhcqhly/4LX+/dO1q5qRmVNooPPPtH50MCp9Q22ZsWg1Mb+GkTaWClZfjAg==",
+  "sign": "6ssaXOBIHvkg/cT6X5tG3Og2/knJLQI7p7SzI5oY2n5N/DcM7aeyAUMUMxc6Ls+Q/M/S/ey3z9vjJx5nOgCgDA==",
   "parts": [
-    "Void-18.1.0-teil1.bin",
-    "Void-18.1.0-teil2.bin",
-    "Void-18.1.0-teil3.bin",
-    "Void-18.1.0-teil4.bin",
-    "Void-18.1.0-teil5.bin"
+    "Void-18.2.0-teil1.bin",
+    "Void-18.2.0-teil2.bin",
+    "Void-18.2.0-teil3.bin",
+    "Void-18.2.0-teil4.bin",
+    "Void-18.2.0-teil5.bin"
   ]
 }
